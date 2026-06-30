@@ -1,0 +1,39 @@
+{
+  "checked_at": "2026-06-27",
+  "sources": [
+    {
+      "name": "City of Berkeley pay and compensation page",
+      "url": "https://berkeleyca.gov/your-government/jobs/pay-and-compensation",
+      "status": "available",
+      "role": "Official City source for salary schedules, benefit matrices, and a link to the State Controller compensation portal.",
+      "local_files": [
+        "data/raw/berkeley-pay-schedule-benefited-2026-03-24.pdf",
+        "data/raw/berkeley-pay-schedule-benefited-2026-03-24.txt",
+        "data/raw/berkeley-benefits-compensation-matrix-2023-11-21.pdf"
+      ],
+      "notes": "This is not actual payroll. It supports base-pay range estimates by job title/FTE."
+    },
+    {
+      "name": "California State Controller Government Compensation in California",
+      "url": "https://gcc.sco.ca.gov/Reports/Cities/City.aspx?entityid=61",
+      "download_url": "https://gcc.sco.ca.gov/Reports/GetReport.aspx?reportName=ExpEmployees&fileType=csv&parameterList=Year:2024;EntityID:61;",
+      "status": "downloaded_official_payroll_source",
+      "role": "Official State Controller compensation portal linked from the City of Berkeley pay-and-compensation page.",
+      "local_files": [
+        "data/raw/payroll/berkeley_state_controller_exp_employees_2024.csv",
+        "data/state_controller_payroll_2024_by_department.csv",
+        "data/state_controller_payroll_2024_by_position.csv"
+      ],
+      "notes": "The user supplied the CSV export after automated requests hit a Cloudflare challenge. The export contains calendar-year 2024 compensation records, aggregated separately from FY 2026 budget/FTE data."
+    },
+    {
+      "name": "Transparent California Berkeley salaries",
+      "url": "https://transparentcalifornia.com/salaries/2024/berkeley/",
+      "download_url": "https://transparentcalifornia.com/download/salaries/berkeley/",
+      "status": "candidate_secondary_payroll_source",
+      "role": "Secondary employee-level salary/payroll presentation for Berkeley. The 2024 Berkeley salaries page was visible, but the download endpoint returned a Cloudflare challenge to automated requests.",
+      "local_files": [],
+      "notes": "Do not mix this into official budget totals without labeling it as a secondary source and checking definitions/timing against the budget fiscal year."
+    }
+  ]
+}

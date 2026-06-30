@@ -1,0 +1,120 @@
+<svg viewBox="0 0 1160 520" role="img" aria-label="Treemap of City of Berkeley FY 2026 adopted all-funds expenditures by department">
+      <g>
+    <rect x="3.00" y="3.00" width="343.29" height="395.13" rx="5" fill="#1f6f8b"></rect>
+    <title>Public Works: $181.9M (23.2%)</title>
+    <text x="13" y="25" class="tile-title">Public Works</text>
+    <text x="13" y="45" class="tile-value">$181.9M | 23.2%</text>
+    
+  </g>
+<g>
+    <rect x="352.29" y="3.00" width="259.08" height="395.13" rx="5" fill="#2a9d8f"></rect>
+    <title>Health, Housing &amp; Community Services: $138.0M (17.6%)</title>
+    <text x="362.2926761864013" y="25" class="tile-title">Health, Housing &amp; Community Services</text>
+    <text x="362.2926761864013" y="45" class="tile-value">$138.0M | 17.6%</text>
+    
+  </g>
+<g>
+    <rect x="3.00" y="404.13" width="608.37" height="112.87" rx="5" fill="#8a5a44"></rect>
+    <title>Police: $94.8M (12.1%)</title>
+    <text x="13" y="426.1339660391647" class="tile-title">Police</text>
+    <text x="13" y="446.1339660391647" class="tile-value">$94.8M | 12.1%</text>
+    
+  </g>
+<g>
+    <rect x="617.37" y="3.00" width="417.00" height="160.68" rx="5" fill="#6d597a"></rect>
+    <title>Non-Departmental: $91.5M (11.7%)</title>
+    <text x="627.3694832951169" y="25" class="tile-title">Non-Departmental</text>
+    <text x="627.3694832951169" y="45" class="tile-value">$91.5M | 11.7%</text>
+    
+  </g>
+<g>
+    <rect x="617.37" y="169.68" width="417.00" height="127.06" rx="5" fill="#d17a22"></rect>
+    <title>Fire &amp; Emergency Services: $73.1M (9.3%)</title>
+    <text x="627.3694832951169" y="191.68135263659806" class="tile-title">Fire &amp; Emergency Services</text>
+    <text x="627.3694832951169" y="211.68135263659806" class="tile-value">$73.1M | 9.3%</text>
+    
+  </g>
+<g>
+    <rect x="1040.37" y="3.00" width="116.63" height="293.74" rx="5" fill="#5f7f3f"></rect>
+    <title>Parks, Recreation &amp; Waterfront: $47.7M (6.1%)</title>
+    <text x="1050.371899680132" y="25" class="tile-title">Parks, Recreation &amp; Waterfront</text>
+    <text x="1050.371899680132" y="45" class="tile-value">$47.7M | 6.1%</text>
+    
+  </g>
+<g>
+    <rect x="617.37" y="302.74" width="154.12" height="154.06" rx="5" fill="#536878"></rect>
+    <title>Planning &amp; Development: $33.3M (4.2%)</title>
+    <text x="627.3694832951169" y="324.7366363253394" class="tile-title">Planning &amp; Development</text>
+    <text x="627.3694832951169" y="344.7366363253394" class="tile-value">$33.3M | 4.2%</text>
+    
+  </g>
+<g>
+    <rect x="777.49" y="302.74" width="136.50" height="154.06" rx="5" fill="#b56576"></rect>
+    <title>Berkeley Public Library: $29.6M (3.8%)</title>
+    <text x="787.4923876301874" y="324.7366363253394" class="tile-title">Berkeley Public Library</text>
+    <text x="787.4923876301874" y="344.7366363253394" class="tile-value">$29.6M | 3.8%</text>
+    
+  </g>
+<g>
+    <rect x="617.37" y="462.79" width="296.62" height="54.21" rx="5" fill="#3a6ea5"></rect>
+    <title>Information Technology: $23.7M (3.0%)</title>
+    <text x="627.3694832951169" y="484.7926812961317" class="tile-title">Information Technology</text>
+    <text x="627.3694832951169" y="504.7926812961317" class="tile-value">$23.7M | 3.0%</text>
+    
+  </g>
+<g>
+    <rect x="919.99" y="302.74" width="179.42" height="70.38" rx="5" fill="#6b705c"></rect>
+    <title>City Manager's Office: $18.4M (2.3%)</title>
+    <text x="929.9881753116154" y="324.7366363253394" class="tile-title">City Manager's Office</text>
+    <text x="929.9881753116154" y="344.7366363253394" class="tile-value">$18.4M | 2.3%</text>
+    
+  </g>
+<g>
+    <rect x="919.99" y="379.11" width="179.42" height="43.70" rx="5" fill="#9c6644"></rect>
+    <title>Finance: $12.0M (1.5%)</title>
+    
+    <text x="927.9881753116154" y="401.11225535562124" class="tile-value">$12.0M</text>
+  </g>
+<g>
+    <rect x="1105.41" y="302.74" width="51.59" height="120.08" rx="5" fill="#577590"></rect>
+    <title>City Attorney: $9.43M (1.2%)</title>
+    
+    
+  </g>
+<g>
+    <rect x="919.99" y="428.82" width="92.72" height="61.09" rx="5" fill="#bc6c25"></rect>
+    <title>Rent Stabilization Board: $8.60M (1.1%)</title>
+    
+    <text x="927.9881753116154" y="450.8159302446579" class="tile-value">$8.60M</text>
+  </g>
+<g>
+    <rect x="1018.71" y="428.82" width="65.18" height="61.09" rx="5" fill="#4d908e"></rect>
+    <title>Human Resources: $6.20M (0.8%)</title>
+    
+    
+  </g>
+<g>
+    <rect x="919.99" y="495.91" width="163.90" height="21.09" rx="5" fill="#7f5539"></rect>
+    <title>Mayor and Council: $5.98M (0.8%)</title>
+    
+    
+  </g>
+<g>
+    <rect x="1089.89" y="428.82" width="31.85" height="72.12" rx="5" fill="#355070"></rect>
+    <title>City Auditor: $3.84M (0.5%)</title>
+    
+    
+  </g>
+<g>
+    <rect x="1127.73" y="428.82" width="29.27" height="72.12" rx="5" fill="#6a994e"></rect>
+    <title>City Clerk: $3.58M (0.5%)</title>
+    
+    
+  </g>
+<g>
+    <rect x="1089.89" y="506.94" width="67.11" height="10.06" rx="5" fill="#495057"></rect>
+    <title>Police Accountability: $1.52M (0.2%)</title>
+    
+    
+  </g>
+    </svg>

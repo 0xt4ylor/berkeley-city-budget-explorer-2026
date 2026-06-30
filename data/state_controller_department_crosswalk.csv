@@ -1,0 +1,215 @@
+payroll_department_or_subdivision,budget_department,map_status,map_method,map_note,employee_records,position_count,total_wages,total_retirement_health_contribution,total_compensation
+Pd - Operations - Patrol,Police,mapped,prefix: Police Department,,125,11,22386522,18514318,40900840
+FD - Operations - Fire Suppression,Fire & Emergency Services,mapped,prefix: Fire Department,,65,6,15185891,8454747,23640638
+FD - Operations - Emergency Medical Services,Fire & Emergency Services,mapped,prefix: Fire Department,,37,4,7275762,3999299,11275061
+PD -Investigation  Detect/Crime Analyst,Police,mapped,prefix: Police Department,,30,8,6065660,4759720,10825380
+Pw - Zero Waste - Commercial,Public Works,mapped,prefix: Public Works,,40,4,4107289,2161820,6269109
+PD - Support Services - Communication Center,Police,mapped,prefix: Police Department,,34,5,3967591,1480459,5448050
+PW- Zero Waste Transfer & Disposal,Public Works,mapped,prefix: Public Works,,28,8,3099379,1662300,4761679
+Pw - Zero Waste - Residential,Public Works,mapped,prefix: Public Works,,25,5,3085733,1537261,4622994
+Fd - Operations - Training,Fire & Emergency Services,mapped,prefix: Fire Department,,15,9,2793174,1503177,4296351
+Ca - Legal Advice & Litigation,City Attorney,mapped,prefix: City Attorney,,18,11,2651679,1221399,3873078
+PW-Streets -Sanitary Sewer Maintenance,Public Works,mapped,prefix: Public Works,,27,7,2479905,1389600,3869505
+Prw-Parks - Landscaping,"Parks, Recreation & Waterfront",mapped,"prefix: Parks, Recreation, and Waterfront",,32,8,2543897,1301572,3845469
+CMO - Office Of The City Management,City Manager's Office,mapped,prefix: City Manager's Office,,14,10,2664446,1096904,3761350
+Plan-Land Use - Division,Planning & Development,mapped,prefix: Planning,,28,8,2428656,1301770,3730426
+Fd - Fire Prevention,Fire & Emergency Services,mapped,prefix: Fire Department,,16,7,1890353,1446113,3336466
+FD Operations Emergency Medical Services S-P,Fire & Emergency Services,mapped,prefix: Fire Department,,35,2,1975319,1202227,3177546
+PD - Investigation -  Parking Enforce,Police,mapped,prefix: Police Department,,24,3,2035284,1045724,3081008
+PD - Support Services - Jail,Police,mapped,prefix: Police Department,,19,3,1888961,1130008,3018969
+PD - Investigation - Traffic,Police,mapped,prefix: Police Department,,8,4,1449441,1270354,2719795
+HHCS-Director - Fiscal And Administration,"Health, Housing & Community Services",mapped,"prefix: Health, Housing & Community Services",,17,8,1567787,963877,2531664
+Bpl - Circulation Services,Berkeley Public Library,mapped,prefix: Berkeley Public Library,,39,8,1624839,877704,2502543
+Pw Director - Clean Cities,Public Works,mapped,prefix: Public Works,,19,4,1570707,917472,2488179
+It-Ebs - Business Applications,Information Technology,mapped,prefix: Information Technology,,14,3,1639717,809392,2449109
+Hhcs-Mh - Compliance/Outcomes,"Health, Housing & Community Services",mapped,"prefix: Health, Housing & Community Services",,15,8,1564087,840673,2404760
+PD -Support Services - Records/Subpoena,Police,mapped,prefix: Police Department,,13,7,1341190,1041512,2382702
+PW-Transportation - Traffic Engineer,Public Works,mapped,prefix: Public Works,,29,11,1606389,742197,2348586
+Plan-Building & Safety - Building,Planning & Development,mapped,prefix: Planning,,13,6,1445383,798867,2244250
+PW-Streets - Street Maintenance,Public Works,mapped,prefix: Public Works,,14,6,1380651,752925,2133576
+PRW - Capital Improvement Project,"Parks, Recreation & Waterfront",mapped,"prefix: Parks, Recreation, and Waterfront",,14,8,1366383,735317,2101700
+HHCS-Director - Office Of Director,"Health, Housing & Community Services",mapped,"prefix: Health, Housing & Community Services",,13,10,1358319,712314,2070633
+Bpl - Office Of The Director,Berkeley Public Library,mapped,prefix: Berkeley Public Library,,10,7,1297929,698069,1995998
+Pw-Equipment -Transfer Station,Public Works,mapped,prefix: Public Works,,12,5,1204263,650810,1855073
+PW-General Engineer - Construction & Inspection,Public Works,mapped,prefix: Public Works,,11,4,1178376,650495,1828871
+Cc - Office Of The City Clerk,City Clerk,mapped,prefix: City Clerk,,10,4,1163605,656791,1820396
+Fd - Office Of The Fire Chief,Fire & Emergency Services,mapped,prefix: Fire Department,,10,8,1166899,610422,1777321
+HR - Personnel And Administration Services,Human Resources,mapped,prefix: Human Resources,,25,7,1103571,669418,1772989
+Prw-Parks - Forestry Service,"Parks, Recreation & Waterfront",mapped,"prefix: Parks, Recreation, and Waterfront",,15,7,1150352,616902,1767254
+PW Director - Administration & Fiscal,Public Works,mapped,prefix: Public Works,,14,6,1093147,644606,1737753
+Hhcs-Hcs - Division,"Health, Housing & Community Services",mapped,"prefix: Health, Housing & Community Services",,9,8,1105525,580810,1686335
+Planning - Office Of Director,Planning & Development,mapped,prefix: Planning,,9,6,1112426,559772,1672198
+Prw - Office Of The Director,"Parks, Recreation & Waterfront",mapped,"prefix: Parks, Recreation, and Waterfront",,11,8,1074460,579742,1654202
+FD - Chief  Administration & Fiscal Services,Fire & Emergency Services,mapped,prefix: Fire Department,,11,6,1033446,619370,1652816
+Hhcs-Hcs - Housing,"Health, Housing & Community Services",mapped,"prefix: Health, Housing & Community Services",,11,4,1028097,579453,1607550
+Cmo - Economic Development,City Manager's Office,mapped,prefix: City Manager's Office,,8,6,1067844,523198,1591042
+Rb - Registration/Public Info,Rent Stabilization Board,mapped,prefix: Rent Board,,11,6,999469,588859,1588328
+Cmo - Animal Services,City Manager's Office,review,prefix: City Manager's Office,Animal Services sits under CMO in this export; verify against budget organization if comparing services,14,7,996792,589435,1586227
+Plan-Building & Safety- Housing Inspector,Planning & Development,mapped,prefix: Planning,,12,9,1035882,543827,1579709
+PRW-Recreation - Administration,"Parks, Recreation & Waterfront",mapped,"prefix: Parks, Recreation, and Waterfront",,15,9,1005834,557873,1563707
+Hhcs-Hcs - Homeless Services,"Health, Housing & Community Services",mapped,"prefix: Health, Housing & Community Services",,9,2,995045,556829,1551874
+Plan-Building & Safety- Plan Check,Planning & Development,mapped,prefix: Planning,,7,4,951967,585834,1537801
+Pd -Pro Stand - Person & Train,Police,mapped,prefix: Police Department,,10,5,865945,667754,1533699
+Hhcs-Ph - Youth Development,"Health, Housing & Community Services",mapped,"prefix: Health, Housing & Community Services",,313,7,1305348,226146,1531494
+Pd -Office Of The Police Chief,Police,mapped,prefix: Police Department,,4,4,821435,680851,1502286
+PRW-Recreation - King Swim Center,"Parks, Recreation & Waterfront",mapped,"prefix: Parks, Recreation, and Waterfront",,154,9,1410041,91533,1501574
+Auditor - Payroll Division,City Auditor,mapped,prefix/name: City Auditor,,8,4,956026,516915,1472941
+Hhcs-Mh - Adult Service Cct,"Health, Housing & Community Services",mapped,"prefix: Health, Housing & Community Services",,12,4,942320,466053,1408373
+IT-311 Customer Service Division,Information Technology,mapped,prefix: Information Technology,,10,4,820810,584933,1405743
+Bpl - North Branch,Berkeley Public Library,mapped,prefix: Berkeley Public Library,,18,7,873414,526179,1399593
+PRW-Parks - Building Maintenance,"Parks, Recreation & Waterfront",mapped,"prefix: Parks, Recreation, and Waterfront",,8,3,883018,506972,1389990
+Hr - Employee Relations,Human Resources,mapped,prefix: Human Resources,,10,6,894573,478626,1373199
+Hhcs-Mh - Crisis Services,"Health, Housing & Community Services",mapped,"prefix: Health, Housing & Community Services",,12,6,866674,496529,1363203
+Rb - Office Of The Director,Rent Stabilization Board,mapped,prefix: Rent Board,,9,8,877837,472798,1350635
+PW Director - Corp Yard Administration,Public Works,mapped,prefix: Public Works,,9,8,874398,469018,1343416
+Plan-Building & Safety-Permit Center,Planning & Development,mapped,prefix: Planning,,10,6,824769,451145,1275914
+It-Is - Network Operations,Information Technology,mapped,prefix: Information Technology,,10,3,846914,399839,1246753
+PW-General Engineer - Facilities/Buildings,Public Works,mapped,prefix: Public Works,,9,5,855656,390283,1245939
+Plan- Land Use - Policy,Planning & Development,mapped,prefix: Planning,,9,5,796498,439756,1236254
+Hhcs-Eh - Field Services,"Health, Housing & Community Services",mapped,"prefix: Health, Housing & Community Services",,8,3,787281,443266,1230547
+Bpl - West Branch,Berkeley Public Library,mapped,prefix: Berkeley Public Library,,13,6,746514,474702,1221216
+PRW-Recreation - Citywide Athletics,"Parks, Recreation & Waterfront",mapped,"prefix: Parks, Recreation, and Waterfront",,52,8,988274,216200,1204474
+Bpl - South Branch,Berkeley Public Library,mapped,prefix: Berkeley Public Library,,15,8,754997,445819,1200816
+Prw-Waterfront - Landscaping Services,"Parks, Recreation & Waterfront",mapped,"prefix: Parks, Recreation, and Waterfront",,10,6,829464,369274,1198738
+PW-Facilities Management-Elec/Communication Systems Maintenance,Public Works,mapped,prefix: Public Works,,7,5,733810,444656,1178466
+FD - Operation - Fire Suppression,Fire & Emergency Services,mapped,prefix: Fire Department,,3,3,752985,423880,1176865
+Plan-Energy And Sustainability,Planning & Development,mapped,prefix: Planning,,7,5,763044,401115,1164159
+Cmo - Budget & Fiscal Management,City Manager's Office,mapped,prefix: City Manager's Office,,5,2,765897,389391,1155288
+PW Director- Office Of The Director,Public Works,mapped,prefix: Public Works,,7,6,742856,394564,1137420
+Bpl - Central Children,Berkeley Public Library,mapped,prefix: Berkeley Public Library,,8,5,690856,436156,1127012
+Cmo - Neighborhood Services,City Manager's Office,mapped,prefix: City Manager's Office,,7,5,722108,374849,1096957
+PW-General Engineer - Streets,Public Works,mapped,prefix: Public Works,,6,4,689200,359219,1048419
+Hhcs-Mh - Family & Youth Services,"Health, Housing & Community Services",mapped,"prefix: Health, Housing & Community Services",,9,6,636198,410215,1046413
+HHCS-Aging - Sth Berkeley Senior Center,"Health, Housing & Community Services",mapped,"prefix: Health, Housing & Community Services",,16,8,701281,323706,1024987
+Plan-Toxics,Planning & Development,mapped,prefix: Planning,,7,4,649770,374473,1024243
+Finance- Accounting - General Accounting,Finance,mapped,prefix: Finance,,8,3,683833,327331,1011164
+Hhcs-Mh - Medical,"Health, Housing & Community Services",mapped,"prefix: Health, Housing & Community Services",,7,5,720882,284966,1005848
+Pd - Chief Internal Affairs,Police,mapped,prefix: Police Department,,3,2,590435,411259,1001694
+PW-Facilities Management -Traf Signal Maintenance,Public Works,mapped,prefix: Public Works,,5,3,674585,311647,986232
+FD - Fire Special Operations/OES,Fire & Emergency Services,mapped,prefix: Fire Department,,11,4,542103,431905,974008
+IT-EBS - Enterprise Appliications,Information Technology,mapped,prefix: Information Technology,,5,3,619565,352016,971581
+Plan-Building & Safety - Administration,Planning & Development,mapped,prefix: Planning,,6,5,609782,360991,970773
+Hhcs-Mh- Homeless Fsp,"Health, Housing & Community Services",mapped,"prefix: Health, Housing & Community Services",,8,6,606691,362768,969459
+It - Office Of It Director,Information Technology,mapped,prefix: Information Technology,,5,4,627217,337795,965012
+PW-General Engineer - Sewers,Public Works,mapped,prefix: Public Works,,7,7,672842,287319,960161
+PW-Transportation - Administration,Public Works,mapped,prefix: Public Works,,5,5,591760,363572,955332
+Bpl - Claremont Branch,Berkeley Public Library,mapped,prefix: Berkeley Public Library,,13,8,600134,354797,954931
+PW-Facilities Management-Routine Building Maintenance,Public Works,mapped,prefix: Public Works,,6,2,561356,371512,932868
+Council Offices,Mayor and Council,mapped,Mayor/Council office or district,,12,1,622645,307829,930474
+Mayor'S Office,Mayor and Council,mapped,Mayor/Council office or district,,11,3,678673,222911,901584
+Bpl - Information Systems,Berkeley Public Library,mapped,prefix: Berkeley Public Library,,5,4,586284,303735,890019
+HHCS-Aging -North Berkeley Senior Center,"Health, Housing & Community Services",mapped,"prefix: Health, Housing & Community Services",,12,5,564245,316616,880861
+Auditor - Performance Division,City Auditor,mapped,prefix/name: City Auditor,,9,4,564846,307445,872291
+Cmo - Communications,City Manager's Office,mapped,prefix: City Manager's Office,,7,3,596684,275542,872226
+Rb - Legal,Rent Stabilization Board,mapped,prefix: Rent Board,,3,2,565768,296625,862393
+Finance-Revenue Collection - Licensing,Finance,mapped,prefix: Finance,,7,7,529332,332288,861620
+Bpl - Central Art And Music,Berkeley Public Library,mapped,prefix: Berkeley Public Library,,9,5,555806,303740,859546
+HHCS-Phou - Communicable Disease,"Health, Housing & Community Services",mapped,"prefix: Health, Housing & Community Services",,9,6,534469,314023,848492
+Hhcs-Mh - Adult Service Fsp,"Health, Housing & Community Services",mapped,"prefix: Health, Housing & Community Services",,7,5,521492,304799,826291
+Hhcs-Mh - Administration,"Health, Housing & Community Services",mapped,"prefix: Health, Housing & Community Services",,5,3,532396,290137,822533
+Bpl - Technical Services,Berkeley Public Library,mapped,prefix: Berkeley Public Library,,7,5,541651,270851,812502
+Hhcs-Ph -Women Infant & Children,"Health, Housing & Community Services",mapped,"prefix: Health, Housing & Community Services",,6,5,494304,311744,806048
+HHCS-MH - Family And Youth Services BHS,"Health, Housing & Community Services",mapped,"prefix: Health, Housing & Community Services",,5,3,532250,270513,802763
+Finance - Office Of The Director,Finance,mapped,prefix: Finance,,4,3,515580,283443,799023
+Hhcs-Mh - Division,"Health, Housing & Community Services",mapped,"prefix: Health, Housing & Community Services",,4,4,531226,266385,797611
+Hhcs-Ph - Family Well - Wbfwc,"Health, Housing & Community Services",mapped,"prefix: Health, Housing & Community Services",,6,4,518847,270961,789808
+Pw-Zero Waste -Container/Carts,Public Works,mapped,prefix: Public Works,,5,2,568079,220381,788460
+Prw-Waterfront - Operations,"Parks, Recreation & Waterfront",mapped,"prefix: Parks, Recreation, and Waterfront",,13,9,528659,238610,767269
+PW-Transportation - Parking MTR Maintenance,Public Works,mapped,prefix: Public Works,,5,2,502030,257940,759970
+Director Of Policy Accountability,Police Accountability,mapped,explicit Police Accountability department,,5,3,510099,234665,744764
+PD - Chief Administration & Fiscal Services,Police,mapped,prefix: Police Department,,4,2,423545,295001,718546
+Pw-Transportation - Planning,Public Works,mapped,prefix: Public Works,,7,4,454309,252804,707113
+Pw - Zero Waste Administration,Public Works,mapped,prefix: Public Works,,4,3,405090,289881,694971
+Pw-Equipment - Corp Yard,Public Works,mapped,prefix: Public Works,,4,3,401105,245032,646137
+PW-Transportation - Parking Services,Public Works,mapped,prefix: Public Works,,7,6,387044,243967,631011
+Prw-Parks - Division,"Parks, Recreation & Waterfront",mapped,"prefix: Parks, Recreation, and Waterfront",,5,4,404320,222719,627039
+PW-Streets - Storm Drain Maintenance,Public Works,mapped,prefix: Public Works,,5,4,368959,250646,619605
+Bpl - Fiscal Service,Berkeley Public Library,mapped,prefix: Berkeley Public Library,,4,4,388766,230738,619504
+Hr - Office Of Hr Director,Human Resources,mapped,prefix: Human Resources,,4,3,414503,197183,611686
+Hhcs-Ph - Health Promotion,"Health, Housing & Community Services",mapped,"prefix: Health, Housing & Community Services",,7,6,368260,239546,607806
+Hhcs-Aging - Nutrition,"Health, Housing & Community Services",mapped,"prefix: Health, Housing & Community Services",,12,7,400010,207242,607252
+Hhcs-Aging - Social Services,"Health, Housing & Community Services",mapped,"prefix: Health, Housing & Community Services",,5,4,383089,222209,605298
+Bpl - Central Reference,Berkeley Public Library,mapped,prefix: Berkeley Public Library,,9,5,413665,189266,602931
+Finance-General Services - Procurement,Finance,mapped,prefix: Finance,,4,3,369185,233515,602700
+PW-Facilities Management - Janitorial Services,Public Works,mapped,prefix: Public Works,,8,1,347315,234672,581987
+PD - Support Services - Division,Police,mapped,prefix: Police Department,,1,1,293393,288203,581596
+PRW-Recreation - Yap (MLK Recreation Center),"Parks, Recreation & Waterfront",mapped,"prefix: Parks, Recreation, and Waterfront",,24,5,489665,85904,575569
+HHCS-PH - Youth Services - Clinical,"Health, Housing & Community Services",mapped,"prefix: Health, Housing & Community Services",,8,7,380812,189960,570772
+PRW-Recreation - James Kenney Center,"Parks, Recreation & Waterfront",mapped,"prefix: Parks, Recreation, and Waterfront",,30,4,500055,68167,568222
+PW-Transportation - Parking Meter Collection,Public Works,mapped,prefix: Public Works,,5,1,349747,215915,565662
+Prw-Recreation - Tuolumne Camp,"Parks, Recreation & Waterfront",mapped,"prefix: Parks, Recreation, and Waterfront",,105,7,481873,46486,528359
+PW-General Engineer - Division,Public Works,mapped,prefix: Public Works,,3,3,360315,166148,526463
+Hhcs-Phou Unit,"Health, Housing & Community Services",mapped,"prefix: Health, Housing & Community Services",,3,3,346779,171382,518161
+Bpl - Facilities,Berkeley Public Library,mapped,prefix: Berkeley Public Library,,3,2,321335,194507,515842
+PRW-Recreation - Echo Lake Camp,"Parks, Recreation & Waterfront",mapped,"prefix: Parks, Recreation, and Waterfront",,82,6,466811,46727,513538
+Hhcs-Mh - Adult Service Fit,"Health, Housing & Community Services",mapped,"prefix: Health, Housing & Community Services",,3,3,318075,193889,511964
+Bpl - Central Support,Berkeley Public Library,mapped,prefix: Berkeley Public Library,,6,5,334517,171485,506002
+Cmo - Code Enforcement,City Manager's Office,mapped,prefix: City Manager's Office,,3,2,332611,155417,488028
+Hhcs-Ph - Division,"Health, Housing & Community Services",mapped,"prefix: Health, Housing & Community Services",,4,4,326684,148190,474874
+PRW-Waterfront - Building Maintenance,"Parks, Recreation & Waterfront",mapped,"prefix: Parks, Recreation, and Waterfront",,3,1,291122,182976,474098
+Finance-Revenue Collection - Billing,Finance,mapped,prefix: Finance,,4,3,292090,175762,467852
+Bpl - Collections Management,Berkeley Public Library,mapped,prefix: Berkeley Public Library,,3,3,288577,177208,465785
+Finance-Treasury - Revenue Development,Finance,mapped,prefix: Finance,,3,2,289142,171746,460888
+PW-Facilities Management - Property Management,Public Works,mapped,prefix: Public Works,,3,3,285867,172567,458434
+PRW-Recreation - Live Oak Center,"Parks, Recreation & Waterfront",mapped,"prefix: Parks, Recreation, and Waterfront",,19,3,401684,56729,458413
+Rb - Board Members,Rent Stabilization Board,mapped,prefix: Rent Board,,10,1,291634,158317,449951
+Hhcs-Ph - Preparedness,"Health, Housing & Community Services",mapped,"prefix: Health, Housing & Community Services",,4,3,284675,165157,449832
+Bpl - Tool Library,Berkeley Public Library,mapped,prefix: Berkeley Public Library,,6,2,294358,153189,447547
+PRW-Recreation - Frances Albrier,"Parks, Recreation & Waterfront",mapped,"prefix: Parks, Recreation, and Waterfront",,20,3,392042,44196,436238
+Hhcs-Aging - Division,"Health, Housing & Community Services",mapped,"prefix: Health, Housing & Community Services",,3,3,273360,161745,435105
+Office Of The City Auditor,City Auditor,mapped,prefix/name: City Auditor,,2,2,267481,164023,431504
+Finance-Accounting - Accounts Payable,Finance,mapped,prefix: Finance,,3,3,254978,175058,430036
+Bpl - Literacy Services,Berkeley Public Library,mapped,prefix: Berkeley Public Library,,9,4,290615,134251,424866
+PRW-Recreation -Water Adventure Playground,"Parks, Recreation & Waterfront",mapped,"prefix: Parks, Recreation, and Waterfront",,21,4,331345,93507,424852
+Pd - Pro Stand- Policy & Audit,Police,mapped,prefix: Police Department,,1,1,201381,219582,420963
+Hhcs-Ph - Administration,"Health, Housing & Community Services",mapped,"prefix: Health, Housing & Community Services",,4,4,261180,151521,412701
+Finance-Revenue Collection - Customer Services,Finance,mapped,prefix: Finance,,3,2,236347,167103,403450
+Rb - Hearings,Rent Stabilization Board,mapped,prefix: Rent Board,,2,2,234909,158652,393561
+PW-General Engineer - Services,Public Works,mapped,prefix: Public Works,,2,2,231294,153475,384769
+Council District 7,Mayor and Council,mapped,Mayor/Council office or district,,14,3,286194,95255,381449
+Hhcs-Hcs - Community Services,"Health, Housing & Community Services",mapped,"prefix: Health, Housing & Community Services",,3,3,215795,140911,356706
+Pw-Streets - Division,Public Works,mapped,prefix: Public Works,,2,2,221167,133696,354863
+Finance-Treasury - Division,Finance,mapped,prefix: Finance,,2,2,232241,121561,353802
+PW-Facilities Management - Division,Public Works,mapped,prefix: Public Works,,2,2,268935,84215,353150
+PRW-Recreation -Pre K Tots,"Parks, Recreation & Waterfront",mapped,"prefix: Parks, Recreation, and Waterfront",,14,4,243087,103775,346862
+Council District 3,Mayor and Council,mapped,Mayor/Council office or district,,6,2,223887,111958,335845
+Council District 1,Mayor and Council,mapped,Mayor/Council office or district,,3,2,190091,136815,326906
+Hhcs-Eh - Division,"Health, Housing & Community Services",mapped,"prefix: Health, Housing & Community Services",,3,3,236339,82403,318742
+Council District 2,Mayor and Council,mapped,Mayor/Council office or district,,6,2,218665,91737,310402
+Prw-Recreation - Day Camp,"Parks, Recreation & Waterfront",mapped,"prefix: Parks, Recreation, and Waterfront",,24,4,255760,40769,296529
+Hhcs-Ph - Oral Health,"Health, Housing & Community Services",mapped,"prefix: Health, Housing & Community Services",,2,2,188272,107691,295963
+Council District 5,Mayor and Council,mapped,Mayor/Council office or district,,3,2,194453,94423,288876
+Finance - Treasury - Operations,Finance,mapped,prefix: Finance,,2,2,164609,112831,277440
+Finance-Treasury - Administration,Finance,mapped,prefix: Finance,,2,2,205042,65927,270969
+It-Ebs - Enterprise And Bus.,Information Technology,mapped,prefix: Information Technology,,1,1,156486,101914,258400
+Hhcs-Phou - Vital Statistics,"Health, Housing & Community Services",mapped,"prefix: Health, Housing & Community Services",,2,2,157568,97575,255143
+HR - Training & Development,Human Resources,mapped,prefix: Human Resources,,1,1,166817,79261,246078
+"HHCS-PH -Maternal, Child, and Adolescent Health","Health, Housing & Community Services",mapped,"prefix: Health, Housing & Community Services",,2,2,156960,87726,244686
+Finance -Revenue Collection - Division,Finance,mapped,prefix: Finance,,1,1,151681,90627,242308
+PW-Equipment - Division,Public Works,mapped,prefix: Public Works,,1,1,157713,75438,233151
+Prw-Waterfront - Division,"Parks, Recreation & Waterfront",mapped,"prefix: Parks, Recreation, and Waterfront",,1,1,140447,86553,227000
+Council District 4,Mayor and Council,mapped,Mayor/Council office or district,,5,1,152706,64069,216775
+Pw -Zero Waste Special Collect,Public Works,mapped,prefix: Public Works,,1,1,148780,66903,215683
+Finance - Accounting - Division,Finance,mapped,prefix: Finance,,1,1,136644,76681,213325
+Prw-Recreation - Division,"Parks, Recreation & Waterfront",mapped,"prefix: Parks, Recreation, and Waterfront",,1,1,142479,69247,211726
+Plan-Building & Safety - Comm Serv,Planning & Development,mapped,prefix: Planning,,1,1,128100,82364,210464
+PW-General Engineer - Development/Permits,Public Works,mapped,prefix: Public Works,,1,1,139460,70833,210293
+HR - Eeco & Diversity,Human Resources,mapped,prefix: Human Resources,,1,1,116573,82607,199180
+PW-General Engineer - Storm,Public Works,mapped,prefix: Public Works,,2,1,110768,75621,186389
+PRW-Recreation - Teens (MLK Recreation Center),"Parks, Recreation & Waterfront",mapped,"prefix: Parks, Recreation, and Waterfront",,11,3,138129,41360,179489
+Council District 6,Mayor and Council,mapped,Mayor/Council office or district,,2,2,117103,58464,175567
+Finance-General Services - Division,Finance,mapped,prefix: Finance,,2,1,117370,52677,170047
+Council District 8,Mayor and Council,mapped,Mayor/Council office or district,,2,1,105245,51981,157226
+Finance - Analytical Systems Division,Finance,mapped,prefix: Finance,,1,1,127203,20635,147838
+PRW-Recreation - Willard Clubhouse,"Parks, Recreation & Waterfront",mapped,"prefix: Parks, Recreation, and Waterfront",,7,2,136732,0,136732
+Non-Departmental,Non-Departmental,mapped,explicit Non-Departmental,,6,1,134074,0,134074
+Fd - Operations - Division,Fire & Emergency Services,mapped,prefix: Fire Department,,1,1,82471,43404,125875
+PD - Operations - Reserves/Hourly,Police,mapped,prefix: Police Department,,7,2,91285,0,91285
+Finance-General Services - Mail Service,Finance,mapped,prefix: Finance,,1,1,52799,33617,86416
+PD - Operation - Reserves/Hourly,Police,mapped,prefix: Police Department,,3,2,80489,0,80489
+PRW-Recreation -Playgrounds (MLK Recreation),"Parks, Recreation & Waterfront",mapped,"prefix: Parks, Recreation, and Waterfront",,5,2,33389,0,33389
+CMO - Office Of Director Police Academy,City Manager's Office,review,prefix: City Manager's Office,label mentions Police Academy but prefix maps to CMO,1,1,25103,7491,32594
+PRW-Recreation - Therapeutic Recreation,"Parks, Recreation & Waterfront",mapped,"prefix: Parks, Recreation, and Waterfront",,2,2,18173,0,18173
+PRW-Recreation - W Campus Swim Center,"Parks, Recreation & Waterfront",mapped,"prefix: Parks, Recreation, and Waterfront",,2,2,8637,0,8637
+HHCS-EH - Administration,"Health, Housing & Community Services",mapped,"prefix: Health, Housing & Community Services",,1,1,112,2351,2463
+CME - Animal Services,City Manager's Office,review,prefix likely City Manager/CMO typo,Animal Services sits under CMO in this export; verify against budget organization if comparing services,1,1,277,0,277

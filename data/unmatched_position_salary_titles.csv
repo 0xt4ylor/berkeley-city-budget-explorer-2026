@@ -1,0 +1,5 @@
+department,position_title,fy2026_fte,normalized_title,note
+Fire & Emergency Services,Limited Term Emergency Medical Technician,10,LIMITED TERM EMERGENCY MEDICAL TECHNICIAN,No benefited pay-schedule match found. Add a manual mapping in scripts/create_position_salary_ranges.mjs only when the pay-schedule equivalent is clear.
+Berkeley Public Library,Senior Librarian,3,SENIOR LIBRARIAN,No benefited pay-schedule match found. Add a manual mapping in scripts/create_position_salary_ranges.mjs only when the pay-schedule equivalent is clear.
+Public Works,Senior Drafting Technician,1,SENIOR DRAFTING TECHNICIAN,No benefited pay-schedule match found. Add a manual mapping in scripts/create_position_salary_ranges.mjs only when the pay-schedule equivalent is clear.
+"Health, Housing & Community Services",Mid-Level Practitioner,0.6,MID LEVEL PRACTITIONER,No benefited pay-schedule match found. Add a manual mapping in scripts/create_position_salary_ranges.mjs only when the pay-schedule equivalent is clear.

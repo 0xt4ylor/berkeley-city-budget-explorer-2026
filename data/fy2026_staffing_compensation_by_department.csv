@@ -1,0 +1,18 @@
+department,fy2026_total_fte,fy2026_general_fund_fte,fy2026_other_funds_fte,fy2026_salaries_benefits,fy2026_salaries_benefits_per_fte,salary_benefits_parse_status
+Police,302,281,21,86126405,285187,parsed
+Fire & Emergency Services,202,162.15,39.85,55371780,274118,parsed
+City Attorney,20,20,0,5227447,261372,parsed
+Mayor and Council,23,23,0,5611805,243992,parsed
+"Parks, Recreation & Waterfront",113,25.84,87.16,25356922,224398,parsed
+City Auditor,15.75,15.25,0.5,3492732,221761,parsed
+Police Accountability,6,6,0,1284306,214051,parsed
+Information Technology,51,0,51,10754812,210879,parsed
+Planning & Development,108.89,16.59,92.3,22841585,209768,parsed
+City Clerk,10,9.43,0.57,2063978,206398,parsed
+"Health, Housing & Community Services",250.2,81.44,168.76,51487206,205784,parsed
+City Manager's Office,56,54.12,1.88,11297382,201739,parsed
+Human Resources,26,17.2,8.8,5107146,196429,parsed
+Public Works,349.94,25.58,324.36,68485625,195707,parsed
+Finance,56,47,9,9862509,176116,parsed
+Berkeley Public Library,133.05,0,133.05,0,,not_parsed
+Rent Stabilization Board,26,0,26,0,,not_parsed

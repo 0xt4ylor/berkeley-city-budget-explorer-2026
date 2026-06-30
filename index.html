@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Berkeley FY 2026 Budget Explorer</title>
+  <style>
+    :root {
+      --ink: #18232d;
+      --muted: #5d6975;
+      --line: #d8d1c6;
+      --bg: #f6f3ed;
+      --accent: #2d5a87;
+      --panel: #ffffff;
+      --warn: #8a5a12;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+    }
+    main {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 30px 28px 44px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 34px;
+      line-height: 1.12;
+      letter-spacing: 0;
+    }
+    h2 {
+      margin: 0 0 8px;
+      font-size: 18px;
+      letter-spacing: 0;
+    }
+    p {
+      line-height: 1.5;
+    }
+    a {
+      color: var(--accent);
+      font-weight: 750;
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    .lede {
+      max-width: 860px;
+      margin: 0 0 22px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 0 0 22px;
+    }
+    .button {
+      display: inline-flex;
+      align-items: center;
+      min-height: 40px;
+      padding: 9px 12px;
+      border: 1px solid var(--line);
+      border-radius: 7px;
+      background: var(--panel);
+      color: var(--ink);
+      font-weight: 800;
+    }
+    .button.primary {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: white;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin: 0 0 18px;
+    }
+    .card {
+      min-width: 0;
+      padding: 15px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--panel);
+    }
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .eyebrow {
+      margin: 0 0 7px;
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 850;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    .note {
+      max-width: 860px;
+      margin: 18px 0 0;
+      color: var(--warn);
+      font-size: 13px;
+      line-height: 1.45;
+    }
+    @media (max-width: 860px) {
+      main { padding: 22px 16px 36px; }
+      .grid { grid-template-columns: 1fr; }
+      h1 { font-size: 32px; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Berkeley FY 2026 Budget Explorer</h1>
+  <p class="lede">A local, static exploration of Berkeley's adopted FY 2026 budget, staffing, payroll context, nonprofit allocations, Measure P evidence, and source lineage.</p>
+
+  <div class="actions">
+    <a class="button primary" href="outputs/berkeley_budget_exploration_guide.html">Start With The Guide</a>
+    <a class="button" href="outputs/berkeley_fy2026_budget_explorer.html">Open Explorer</a>
+    <a class="button" href="outputs/berkeley_fy2026_budget_sankey.html">Sankey Overview</a>
+    <a class="button" href="outputs/source_file_index.html">Sources &amp; Files</a>
+  </div>
+
+  <section class="grid" aria-label="Main entry points">
+    <article class="card">
+      <div class="eyebrow">Guided Path</div>
+      <h2><a href="outputs/berkeley_budget_exploration_guide.html">Budget Explorer Guide</a></h2>
+      <p>Opinionated reading paths for citywide spending, HHCS, nonprofits, personnel, payroll, and caveats.</p>
+    </article>
+    <article class="card">
+      <div class="eyebrow">Interactive Data</div>
+      <h2><a href="outputs/berkeley_fy2026_budget_explorer.html">Drilldown Explorer</a></h2>
+      <p>Expandable views for departments, funds, General Fund, HHCS, agency allocations, Measure P, staffing, payroll, and coverage.</p>
+    </article>
+    <article class="card">
+      <div class="eyebrow">Flow Overview</div>
+      <h2><a href="outputs/berkeley_fy2026_budget_sankey.html">Sankey Overview</a></h2>
+      <p>A high-level fund-type to spending-category flow for the adopted FY 2026 budget. Good for orientation, not drilldown.</p>
+    </article>
+    <article class="card">
+      <div class="eyebrow">Trust Trail</div>
+      <h2><a href="outputs/source_file_index.html">Sources &amp; Files</a></h2>
+      <p>Original public links, local raw files, and use caveats for the PDFs, CSVs, extracted text, and manifests behind the explorer.</p>
+    </article>
+  </section>
+
+</main>
+</body>
+</html>

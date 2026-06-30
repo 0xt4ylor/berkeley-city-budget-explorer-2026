@@ -1,0 +1,144 @@
+{
+  "updated_at": "2026-06-27",
+  "notes": "Manifest for source files under data/raw. Generated/intermediate files outside data/raw are documented in README.md outputs/regeneration sections.",
+  "sources": [
+    {
+      "id": "raw_source_documentation",
+      "title": "Raw source documentation manifests",
+      "url": null,
+      "local_files": [
+        "data/raw/source_manifest.json",
+        "data/raw/payroll_sources.json",
+        "data/raw/hspe/hspe_sources.json"
+      ],
+      "retrieved_date": null,
+      "source_type": "local_documentation",
+      "notes": "Local manifests documenting raw source files, source URLs, retrieval dates, and parsing status."
+    },
+    {
+      "id": "berkeley_city_budget_page",
+      "title": "City of Berkeley City Budget page",
+      "url": "https://berkeleyca.gov/your-government/financial-information/city-budget",
+      "local_files": [
+        "data/raw/city-budget.html",
+        "data/raw/city-budget-links.json"
+      ],
+      "retrieved_date": "2026-06-10",
+      "source_type": "official_city_web_page",
+      "notes": "Source page used to discover the FY 2025-2026 budget PDF."
+    },
+    {
+      "id": "berkeley_financial_information_page",
+      "title": "City of Berkeley financial information page",
+      "url": "https://berkeleyca.gov/your-government/financial-information",
+      "local_files": [
+        "data/raw/financial-information.html",
+        "data/raw/financial-information-links.json"
+      ],
+      "retrieved_date": "2026-06-10",
+      "source_type": "official_city_web_page",
+      "notes": "Broader financial-information page used during source discovery."
+    },
+    {
+      "id": "fy2025_2026_adopted_budget",
+      "title": "Adopted Budget Fiscal Year 2025-2026",
+      "url": "https://berkeleyca.gov/your-government/financial-information/city-budget",
+      "local_files": [
+        "data/raw/FY-2025-2026-Proposed-Biennial-Budget.pdf",
+        "data/raw/FY-2025-2026-Budget.txt"
+      ],
+      "retrieved_date": "2026-06-10",
+      "source_type": "official_city_budget_pdf",
+      "notes": "PDF metadata title is Adopted Budget Fiscal Year 2025-2026. The local filename contains Proposed because it follows the discovered/downloaded filename. Text file is produced with pdftotext -layout."
+    },
+    {
+      "id": "berkeley_pay_and_compensation_page",
+      "title": "City of Berkeley pay and compensation page",
+      "url": "https://berkeleyca.gov/your-government/jobs/pay-and-compensation",
+      "local_files": [],
+      "retrieved_date": "2026-06-11",
+      "source_type": "official_city_web_page",
+      "notes": "Official City page used to find salary schedules, benefit matrices, and the State Controller Government Compensation portal link."
+    },
+    {
+      "id": "berkeley_benefited_pay_schedule_2026_03_24",
+      "title": "City of Berkeley Publicly Available Pay Schedule - Benefited",
+      "url": "https://berkeleyca.gov/your-government/jobs/pay-and-compensation",
+      "local_files": [
+        "data/raw/berkeley-pay-schedule-benefited-2026-03-24.pdf",
+        "data/raw/berkeley-pay-schedule-benefited-2026-03-24.txt"
+      ],
+      "retrieved_date": "2026-06-11",
+      "source_type": "official_city_pay_schedule_pdf",
+      "notes": "Approved 03/24/2026 pay schedule. Text file is produced with pdftotext -layout and parsed into data/berkeley_pay_schedule_benefited.csv."
+    },
+    {
+      "id": "berkeley_non_benefited_pay_schedule",
+      "title": "City of Berkeley Publicly Available Pay Schedule - Non-Benefited",
+      "url": "https://berkeleyca.gov/your-government/jobs/pay-and-compensation",
+      "local_files": [
+        "data/raw/berkeley-pay-schedule-non-benefited.pdf",
+        "data/raw/berkeley-pay-schedule-non-benefited.txt"
+      ],
+      "retrieved_date": "2026-06-11",
+      "source_type": "official_city_pay_schedule_pdf",
+      "notes": "Downloaded during pay-schedule source collection. Current salary-range joins use the benefited pay schedule."
+    },
+    {
+      "id": "berkeley_benefits_compensation_matrix",
+      "title": "City of Berkeley benefits and compensation matrix",
+      "url": "https://berkeleyca.gov/your-government/jobs/pay-and-compensation",
+      "local_files": [
+        "data/raw/berkeley-benefits-compensation-matrix-2023-11-21.pdf"
+      ],
+      "retrieved_date": "2026-06-11",
+      "source_type": "official_city_compensation_pdf",
+      "notes": "Benefits/compensation reference file. Not the source for actual payroll."
+    },
+    {
+      "id": "state_controller_berkeley_exp_employees_2024",
+      "title": "California State Controller Government Compensation in California - Berkeley ExpEmployees CSV, 2024",
+      "url": "https://gcc.sco.ca.gov/Reports/GetReport.aspx?reportName=ExpEmployees&fileType=csv&parameterList=Year:2024;EntityID:61;",
+      "landing_page_url": "https://gcc.sco.ca.gov/Reports/Cities/City.aspx?entityid=61",
+      "local_files": [
+        "data/raw/payroll/berkeley_state_controller_exp_employees_2024.csv"
+      ],
+      "retrieved_date": "2026-06-27",
+      "source_type": "official_state_controller_csv",
+      "notes": "Official State Controller CSV export for Berkeley 2024 employee compensation. The source link maps to the local file data/raw/payroll/berkeley_state_controller_exp_employees_2024.csv. Parsed into data/state_controller_payroll_2024_by_department.csv and data/state_controller_payroll_2024_by_position.csv."
+    },
+    {
+      "id": "hspe_page",
+      "title": "Homeless Services Panel of Experts page",
+      "url": "https://berkeleyca.gov/your-government/boards-commissions/homeless-services-panel-experts",
+      "local_files": [],
+      "retrieved_date": "2026-06-11",
+      "source_type": "official_city_web_page",
+      "notes": "Official City web page listing HSPE meetings, agenda packets, minutes, and attachments. The local HSPE source inventory is data/raw/hspe/hspe_sources.json; downloaded agenda packet PDFs are listed as separate source records."
+    },
+    {
+      "id": "hspe_full_agenda_package_2026_05_04",
+      "title": "HSPE Full Agenda Package 5.4.26",
+      "url": "https://berkeleyca.gov/sites/default/files/legislative-body-meeting-agendas/HSPE%20Full%20Agenda%20Package%205.4.26.pdf",
+      "local_files": [
+        "data/raw/hspe/HSPE_Full_Agenda_Package_2026-05-04.pdf",
+        "data/raw/hspe/HSPE_Full_Agenda_Package_2026-05-04.txt"
+      ],
+      "retrieved_date": "2026-06-11",
+      "source_type": "official_city_agenda_packet_pdf",
+      "notes": "Agenda package with Homeless Program Descriptions, including program budgets, descriptions, and clients served. The PDF cover page says March 4, 2026 even though the user-provided URL filename says 5.4.26."
+    },
+    {
+      "id": "hspe_full_agenda_package_2026_05_06",
+      "title": "HSPE Full Agenda Package 5.6.26",
+      "url": "https://berkeleyca.gov/sites/default/files/legislative-body-meeting-agendas/Full%20agenda%20package%205.6.26.pdf",
+      "local_files": [
+        "data/raw/hspe/HSPE_Full_Agenda_Package_2026-05-06.pdf",
+        "data/raw/hspe/HSPE_Full_Agenda_Package_2026-05-06.txt"
+      ],
+      "retrieved_date": "2026-06-26",
+      "source_type": "official_city_agenda_packet_pdf",
+      "notes": "Agenda packet with Transfer Tax -- Measure P Forecast and Motel Emergency Shelter Programs Set to Expire tables."
+    }
+  ]
+}

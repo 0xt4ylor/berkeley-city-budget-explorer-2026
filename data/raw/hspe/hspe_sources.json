@@ -1,0 +1,25 @@
+[
+  {
+    "title": "Homeless Services Panel of Experts page",
+    "url": "https://berkeleyca.gov/your-government/boards-commissions/homeless-services-panel-experts",
+    "local_path": null,
+    "retrieved_date": "2026-06-11",
+    "notes": "City page listing HSPE meetings, agenda packets, minutes, and attachments."
+  },
+  {
+    "title": "HSPE Full Agenda Package 5.4.26",
+    "url": "https://berkeleyca.gov/sites/default/files/legislative-body-meeting-agendas/HSPE%20Full%20Agenda%20Package%205.4.26.pdf",
+    "local_path": "data/raw/hspe/HSPE_Full_Agenda_Package_2026-05-04.pdf",
+    "text_path": "data/raw/hspe/HSPE_Full_Agenda_Package_2026-05-04.txt",
+    "retrieved_date": "2026-06-11",
+    "notes": "Agenda package with Homeless Program Descriptions, including program budgets, descriptions, and clients served. The PDF cover page says March 4, 2026 even though the user-provided URL filename says 5.4.26."
+  },
+  {
+    "title": "HSPE Full Agenda Package 5.6.26",
+    "url": "https://berkeleyca.gov/sites/default/files/legislative-body-meeting-agendas/Full%20agenda%20package%205.6.26.pdf",
+    "local_path": "data/raw/hspe/HSPE_Full_Agenda_Package_2026-05-06.pdf",
+    "text_path": "data/raw/hspe/HSPE_Full_Agenda_Package_2026-05-06.txt",
+    "retrieved_date": "2026-06-26",
+    "notes": "Agenda packet with Transfer Tax -- Measure P Forecast and Motel Emergency Shelter Programs Set to Expire tables. Parsed separately from Homeless Program Descriptions into data/hspe/measure_p_forecast_2026-05-06.csv and data/hspe/motel_emergency_shelter_expiring_2026-05-06.csv."
+  }
+]

@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Berkeley Budget Explorer Guide</title>
+  <style>
+    :root {
+      --ink: #18232d;
+      --muted: #5d6975;
+      --line: #d8d1c6;
+      --paper: #fffdfa;
+      --bg: #f6f3ed;
+      --accent: #2d5a87;
+      --warn: #8a5a12;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: var(--ink); background: var(--bg); }
+    main { max-width: 1180px; margin: 0 auto; padding: 26px 28px 44px; }
+    h1 { margin: 0 0 8px; font-size: 32px; line-height: 1.12; letter-spacing: 0; }
+    h2 { margin: 28px 0 12px; font-size: 21px; }
+    h3 { margin: 0 0 8px; font-size: 16px; }
+    p { line-height: 1.5; }
+    a { color: var(--accent); font-weight: 750; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .lede { color: var(--muted); max-width: 920px; margin: 0 0 18px; }
+    .topbar { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 22px; }
+    .button { display: inline-flex; align-items: center; border: 1px solid var(--line); border-radius: 7px; background: white; color: var(--ink); padding: 9px 12px; font-weight: 800; }
+    .button.primary { background: var(--ink); color: white; border-color: var(--ink); }
+    .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .card, .path, .qa { background: white; border: 1px solid var(--line); border-radius: 8px; padding: 14px; min-width: 0; }
+    .card p, .path p, .qa p { margin: 7px 0 0; color: var(--muted); }
+    .eyebrow { color: var(--muted); font-size: 11px; font-weight: 850; text-transform: uppercase; letter-spacing: .06em; margin-bottom: 7px; }
+    .path { display: grid; grid-template-columns: 190px 1fr; gap: 14px; margin: 10px 0; }
+    .steps { margin: 0; padding-left: 20px; }
+    .steps li { margin: 6px 0; line-height: 1.45; }
+    .caveat { margin-top: 10px; color: var(--warn); font-size: 13px; line-height: 1.45; }
+    .faq { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .qa h3 { font-size: 15px; }
+    .qa .where { margin-top: 10px; font-size: 13px; color: var(--muted); }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .92em; }
+    @media (max-width: 860px) {
+      main { padding: 20px 16px 34px; }
+      .grid, .faq { grid-template-columns: 1fr; }
+      .path { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Berkeley Budget Explorer Guide</h1>
+  <p class="lede">This is the opinionated path through the budget explorer. Start with the question you actually have; use the linked view for evidence; read the caveat before quoting the result.</p>
+
+  <div class="topbar">
+    <a class="button primary" href="berkeley_fy2026_budget_explorer.html">Open Explorer</a>
+    <a class="button" href="berkeley_fy2026_budget_sankey.html">Sankey Overview</a>
+    <a class="button" href="berkeley_fy2026_budget_explorer.html?view=coverage">Check Coverage / Caveats</a>
+    <a class="button" href="source_file_index.html">Sources &amp; Files</a>
+  </div>
+
+  <section class="grid" aria-label="Recommended starting points">
+    <div class="card">
+      <div class="eyebrow">If you have 2 minutes</div>
+      <h3>Start with the answer panels</h3>
+      <p>Open HHCS, Actual Payroll, Measure P, and Coverage. These views have the strongest built-in interpretation.</p>
+    </div>
+    <div class="card">
+      <div class="eyebrow">If you need confidence</div>
+      <h3>Read caveats before conclusions</h3>
+      <p>Use Coverage / Caveats to distinguish official budget rows, supplemental evidence, estimates, and missing detail.</p>
+    </div>
+    <div class="card">
+      <div class="eyebrow">If numbers disagree</div>
+      <h3>Check the time basis</h3>
+      <p>FY2026 budget, FY2025 community allocations, 2024 payroll actuals, and HSPE forecast rows are different evidence layers.</p>
+    </div>
+  </section>
+
+  <h2>Guided Paths</h2>
+
+  <section class="path">
+    <div>
+      <div class="eyebrow">Citywide</div>
+      <h3>Where does the money go?</h3>
+    </div>
+    <div>
+      <ol class="steps">
+        <li>Open <a href="berkeley_fy2026_budget_explorer.html?view=departments">Departments</a> for all-funds department totals.</li>
+        <li>Open <a href="berkeley_fy2026_budget_explorer.html?view=fundingControl">Funding Control</a> to separate discretionary and restricted money.</li>
+        <li>Open <a href="berkeley_fy2026_budget_explorer.html?view=change">FY24 -> FY26 Change</a> for major movers.</li>
+      </ol>
+      <div class="caveat">Do not treat all-funds totals as discretionary money. Enterprise, special revenue, capital, grants, and internal-service funds behave differently.</div>
+    </div>
+  </section>
+
+  <section class="path">
+    <div>
+      <div class="eyebrow">HHCS</div>
+      <h3>Where is Health, Housing & Community Services money spent?</h3>
+    </div>
+    <div>
+      <ol class="steps">
+        <li>Open <a href="berkeley_fy2026_budget_explorer.html?view=hhcs">Where HHCS Money Goes</a>.</li>
+        <li>Use the answer cards for division spending and the Housing & Community Services General Fund/restricted split.</li>
+        <li>Expand <code>Divisions -> Housing & Community Services</code> for the drilldown.</li>
+      </ol>
+      <div class="caveat">HHCS-wide funds, spending types, and positions are parallel department-wide tables. They are not allocated to each HHCS division in the parsed source.</div>
+    </div>
+  </section>
+
+  <section class="path">
+    <div>
+      <div class="eyebrow">Nonprofits</div>
+      <h3>Which outside agencies get money?</h3>
+    </div>
+    <div>
+      <ol class="steps">
+        <li>Open <a href="berkeley_fy2026_budget_explorer.html?view=communityAgencies">FY25 Agency Allocations</a>.</li>
+        <li>Expand a recipient for official FY2025 allocation programs and funding sources.</li>
+        <li>Look for HSPE child groups for program descriptions, Measure P forecast rows, and motel-expiration context.</li>
+      </ol>
+      <div class="caveat">Official FY2025 allocation rows, HSPE program descriptions, and Measure P forecast rows are separate evidence layers. They are not invoice-level spending.</div>
+    </div>
+  </section>
+
+  <section class="path">
+    <div>
+      <div class="eyebrow">Personnel</div>
+      <h3>How much is staffing and payroll?</h3>
+    </div>
+    <div>
+      <ol class="steps">
+        <li>Open <a href="berkeley_fy2026_budget_explorer.html?view=staffing">Staffing / FTE</a> for FY2026 FTE and budgeted Salaries & Benefits.</li>
+        <li>Open <a href="berkeley_fy2026_budget_explorer.html?view=positions">Position Titles</a> for FTE by title and salary-range estimates.</li>
+        <li>Open <a href="berkeley_fy2026_budget_explorer.html?view=payroll">Actual Payroll</a> for 2024 State Controller actuals.</li>
+        <li>Use <a href="berkeley_fy2026_budget_explorer.html?view=payroll&metric=wages">Actual Payroll in Wages mode</a> when you want to exclude retirement/health contributions.</li>
+      </ol>
+      <div class="caveat">Payroll actuals are calendar-year 2024. Budget/FTE data is FY2026. Ratios are directional, not audit reconciliations.</div>
+    </div>
+  </section>
+
+  <section class="path">
+    <div>
+      <div class="eyebrow">Trust</div>
+      <h3>What should I distrust or qualify?</h3>
+    </div>
+    <div>
+      <ol class="steps">
+        <li>Open <a href="berkeley_fy2026_budget_explorer.html?view=coverage">Coverage / Caveats</a>.</li>
+        <li>Check salary-match coverage, payroll source status, supplemental HSPE evidence, and known gaps.</li>
+        <li>Open <a href="source_file_index.html">Sources &amp; Files</a> to see where the raw PDFs, CSVs, and extracted text came from. It records the local file path and, when available, the original public URL.</li>
+      </ol>
+      <div class="caveat">The most common mistake is mixing official budget authority, payroll actuals, pay-schedule estimates, and supplemental agenda-packet evidence as if they were one table.</div>
+    </div>
+  </section>
+
+  <h2>FAQ</h2>
+  <section class="faq">
+    <article class="qa">
+      <h3>Is “where HHCS money goes” spending or revenue?</h3>
+      <p>In the HHCS division view, division rows are where the money is spent. The General Fund vs non-General-Fund children explain funding source, not additional spending destinations.</p>
+      <div class="where">Where: <a href="berkeley_fy2026_budget_explorer.html?view=hhcs">Where HHCS Money Goes</a></div>
+    </article>
+    <article class="qa">
+      <h3>Why does Rent Board show differently in different places?</h3>
+      <p>The General Fund view can show $0 while all-funds and staffing views still show Rent Board activity. Its funding is not ordinary General Fund spending in the parsed FY2026 view.</p>
+      <div class="where">Where: General Fund, Departments, Staffing / FTE</div>
+    </article>
+    <article class="qa">
+      <h3>Is the payroll tab actual payroll?</h3>
+      <p>Yes, it uses the official State Controller 2024 compensation export. It is still a different time basis from FY2026 budget authority.</p>
+      <div class="where">Where: <a href="berkeley_fy2026_budget_explorer.html?view=payroll">Actual Payroll</a> · <a href="source_file_index.html">Sources &amp; Files</a></div>
+    </article>
+    <article class="qa">
+      <h3>Should I use Total Comp or Wages?</h3>
+      <p>Use Total Comp for full reported compensation including retirement/health. Use Wages when you want pay excluding those contributions.</p>
+      <div class="where">Where: Actual Payroll toolbar</div>
+    </article>
+    <article class="qa">
+      <h3>Can I see every nonprofit payment?</h3>
+      <p>No. The explorer shows adopted allocation rows and supplemental HSPE evidence where parsed. It does not show invoice-level payments.</p>
+      <div class="where">Where: <a href="berkeley_fy2026_budget_explorer.html?view=communityAgencies">FY25 Agency Allocations</a> · <a href="source_file_index.html">Sources &amp; Files</a></div>
+    </article>
+    <article class="qa">
+      <h3>Where should I start if I have a question about a number?</h3>
+      <p>Start with Coverage / Caveats to see whether the number is official, supplemental, estimated, parsed separately, or incomplete. Then use Sources &amp; Files when you need the original URL or local file path.</p>
+      <div class="where">Where: <a href="berkeley_fy2026_budget_explorer.html?view=coverage">Coverage / Caveats</a> · <a href="source_file_index.html">Sources &amp; Files</a></div>
+    </article>
+    <article class="qa">
+      <h3>How do I verify where a source file came from?</h3>
+      <p>Use Sources &amp; Files. It is a readable page listing the downloaded source files used by the explorer, including local paths, original URLs, and use caveats.</p>
+      <div class="where">Where: <a href="source_file_index.html">Sources &amp; Files</a></div>
+    </article>
+  </section>
+</main>
+</body>
+</html>

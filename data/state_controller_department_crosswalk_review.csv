@@ -1,0 +1,4 @@
+payroll_department_or_subdivision,budget_department,map_status,map_method,map_note,employee_records,position_count,total_wages,total_retirement_health_contribution,total_compensation
+Cmo - Animal Services,City Manager's Office,review,prefix: City Manager's Office,Animal Services sits under CMO in this export; verify against budget organization if comparing services,14,7,996792,589435,1586227
+CMO - Office Of Director Police Academy,City Manager's Office,review,prefix: City Manager's Office,label mentions Police Academy but prefix maps to CMO,1,1,25103,7491,32594
+CME - Animal Services,City Manager's Office,review,prefix likely City Manager/CMO typo,Animal Services sits under CMO in this export; verify against budget organization if comparing services,1,1,277,0,277

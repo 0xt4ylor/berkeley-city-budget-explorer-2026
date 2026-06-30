@@ -1,0 +1,498 @@
+department,position_title,fy2021_actual,fy2022_actual,fy2023_actual,fy2024_actual,fy2024_adopted,fy2025_adopted,fy2026_adopted
+City Attorney,Assistant City Attorney,1,1,1,1,1,1,1
+City Attorney,Assistant to the City Attorney,0,1,1,1,1,1,1
+City Attorney,City Attorney,1,0,1,1,1,1,1
+City Attorney,Deputy City Attorney I,0,0,0,0,0,2,2
+City Attorney,Deputy City Attorney III,7,7,8,8,0,0,0
+City Attorney,Deputy City Attorney IV,0,0,0,0,8,8,8
+City Attorney,Legal Office Supervisor,1,1,1,1,1,1,1
+City Attorney,Paralegal,2,2,2,2,2,2,2
+City Attorney,Risk Manager,0,0,0,0,0,1,1
+City Attorney,Senior Legal Secretary,3,3,3,3,3,3,3
+City Auditor,Accounting Office Specialist III,1.75,1.5,1.75,0,0,0,0
+City Auditor,Accounting Technician,2,2,2,3.75,3.75,3.75,3.75
+City Auditor,Administrative Assistant,1,1,1,1,1,1,1
+City Auditor,Audit Manager,1,1,1,2,2,3,3
+City Auditor,Auditor I,1,1,1,1,1,1,1
+City Auditor,Auditor II,3,2,2,2,2,3,3
+City Auditor,Auditor II ***,0,0,1,1,1,0,0
+City Auditor,City Auditor,1,1,1,1,1,1,1
+City Auditor,Deputy Auditor for Payroll Mgmt,1,1,1,1,1,1,1
+City Auditor,Senior Auditor,2,3,3,3,3,2,2
+City Clerk,Assistant City Clerk,3,3,3,3,3,4,4
+City Clerk,Assistant Management Analyst,1,1,1,1,1,0,0
+City Clerk,City Clerk,1,1,1,1,1,1,1
+City Clerk,Deputy City Clerk,1,1,1,1,1,1,1
+City Clerk,Office Specialist II,1,1,1,0,1,0,0
+City Clerk,Office Specialist III,2,2,2,4,2,4,4
+City Clerk,Records Assistant,1,1,1,0,1,0,0
+City Manager's Office,Accounting Office Specialist III,1,1,1,1,1,1,1
+City Manager's Office,Administrative Assistant,1,1,3,3,3,3,3
+City Manager's Office,Administrative Hearing Examiner,1,1,1,1,1,1,1
+City Manager's Office,Animal Control Officer,4,4,4,4,4,4,4
+City Manager's Office,Animal Services Assistant,3.5,3.5,3.5,3.5,3.5,4,4
+City Manager's Office,Animal Services Manager,1,1,1,1,1,1,1
+City Manager's Office,Assistant Management Analyst,1,1,0,0,0,0,0
+City Manager's Office,Assistant to the City Manager,3,3,4,4,4,3,3
+City Manager's Office,Assistant to the City Manager **,0,0,1,1,1,1,1
+City Manager's Office,Associate Management Analyst,3,2,1,1,1,0,0
+City Manager's Office,Budget Manager,1,1,1,1,1,1,1
+City Manager's Office,City Manager,1,1,1,1,1,1,1
+City Manager's Office,Civic Arts Coordinator,1,1,3,2,2,2,2
+City Manager's Office,Code Enforcement Officer II,2,2,2,2,2,2,2
+City Manager's Office,Code Enforcement Supervisor,1,1,1,1,1,1,1
+City Manager's Office,Comunications Specialist,0,0,1,1,1,2,2
+City Manager's Office,Community Development Project Coordinator,1,1,0,1,1,1,1
+City Manager's Office,Community Services Specialist I,1,1,1,1,1,1,1
+City Manager's Office,Community Services Specialist II,2,1,1,1,1,1,1
+City Manager's Office,Deputy City Manager,2,2,2,2,2,2,2
+City Manager's Office,Digital Communications Coordinator,1,3,3,3,3,3,3
+City Manager's Office,"Diversity, Equity and Inclusion (DEI) Officer",0,0,0,0,0,1,1
+City Manager's Office,Economic Development Project Coordinator,2,2,2,2,2,2,2
+City Manager's Office,Health Services Program Specialist,0,1,0,0,0,0,0
+City Manager's Office,Homeless Services Coordinator,0,0,1,1,1,1,1
+City Manager's Office,Manager of Economic Development,1,1,1,1,1,1,1
+City Manager's Office,Office Specialist II,2,1,1,1,1,1,1
+City Manager's Office,Office Specialist III,2,2,2,2,2,2,2
+City Manager's Office,Program Manager II,0,0,0,1,1,1,1
+City Manager's Office,Registered Veterinary Technician,1,1,1,1,1,1,1
+City Manager's Office,Secretary to the City Manager,1,1,1,1,1,1,1
+City Manager's Office,Senior Animal Control Officer,1,1,1,1,1,1,1
+City Manager's Office,Senior Economic Development Project Coordinator,0,0,1,1,1,1,1
+City Manager's Office,Senior Management Analyst,5,5,5,5,5,6,6
+City Manager's Office,Social Services Specialist,0,1,2,2,2,2,2
+Finance,Accountant I,1,1,1,1,1,1,1
+Finance,Accountant II,3,3,3,3,3,3,3
+Finance,Accounting Manager,1,1,1,1,1,1,1
+Finance,Accounting Office Specialist II,6,7,9,9,9,8,8
+Finance,Accounting Office Specialist III,4,4,4,4,4,5,5
+Finance,Accounting Office Specialist Supervisor,3,3,4,4,4,4,4
+Finance,Accounting Technician,2,2,2,2,2,2,2
+Finance,Administrative Secretary,1,1,1,1,1,1,1
+Finance,Assistant Management Analyst,1,1,1,1,1,1,1
+Finance,Associate Management Analyst,1,1,1,1,1,1,1
+Finance,Buyer,1,1,1,1,1,1,1
+Finance,Contract Administrator,1,1,1,1,1,1,1
+Finance,Customer Service Specialist II,5,5,5,5,5,4,4
+Finance,Customer Service Specialist III,0,0,0,0,0,1,1
+Finance,Customer Service Supervisor,1,1,1,1,1,1,1
+Finance,Deputy Director of Finance,0,0,1,1,1,1,1
+Finance,Director of Finance,1,1,1,1,1,1,1
+Finance,Field Representative,2,2,0,0,0,0,0
+Finance,General Services Manager,1,1,1,1,1,1,1
+Finance,Information Systems Specialist,1,1,1,1,1,1,1
+Finance,Mail Services Aide,1,1,1,1,1,1,1
+Finance,Revenue Collection Manager,1,1,1,1,1,1,1
+Finance,Revenue Development Specialist I,2,2,4,4,4,4,4
+Finance,Revenue Development Specialist II,2,2,2,2,2,2,2
+Finance,Revenue Development Supervisor,1,1,1,1,1,1,1
+Finance,Senior Accountant,2,2,2,2,2,2,2
+Finance,Senior Buyer,2,2,2,2,2,2,2
+Finance,Senior Field Representative,1,1,1,1,1,1,1
+Finance,Senior Systems Analyst,0,0,1,1,1,1,1
+Finance,Systems Accountant,1,1,1,1,1,1,1
+Finance,Treasury Manager,1,1,1,1,1,1,1
+Fire & Emergency Services,Accounting Office Specialist II,0,0,1,1,1,1,1
+Fire & Emergency Services,Accounting Office Specialist III,4,4,4,4,4,4,4
+Fire & Emergency Services,Administrative & Fiscal Services Manager,1,1,1,1,1,1,1
+Fire & Emergency Services,Administrative Assistant,1,1,3,3,3,3,3
+Fire & Emergency Services,Administrative Secretary,1,1,1,1,1,1,1
+Fire & Emergency Services,Assistant Fire Chief,2,2,4,3,3,3,3
+Fire & Emergency Services,Assistant Management Analyst,1,1,1,1,1,1,1
+Fire & Emergency Services,Associate Management Analyst,1,1,2,2,2,2,2
+Fire & Emergency Services,Battalion Chief,3,3,3,3,3,3,3
+Fire & Emergency Services,Communications Specialist,0,0,1,1,1,0,0
+Fire & Emergency Services,Deputy Fire Chief,1,1,1,2,2,2,2
+Fire & Emergency Services,Deputy Fire Marshal,1,1,1,1,1,1,1
+Fire & Emergency Services,Emerg. Medical Svcs. Qual. Improv. & Educ. Coord.,0,0,1,1,1,1,1
+Fire & Emergency Services,Emergency Services Coordinator,3,3,3,3,3,3,3
+Fire & Emergency Services,Fire and Life-Safety Plans Examiner,2,2,2,2,2,2,2
+Fire & Emergency Services,Fire Apparatus Operator,33,33,33,33,33,33,33
+Fire & Emergency Services,Fire Captain I/II,31,31,33,33,33,33,33
+Fire & Emergency Services,Fire Chief,1,1,1,1,1,1,1
+Fire & Emergency Services,Fire Marshal,1,1,1,1,1,1,1
+Fire & Emergency Services,Fire Prevention Inspector (Sworn),1,1,8,8,8,8,8
+Fire & Emergency Services,Fire Prevention Inspector (Civilian),2,2,0,0,0,0,0
+Fire & Emergency Services,Firefighter,54,54,57,57,57,42,42
+Fire & Emergency Services,Limited Term Emergency Medical Technician,0,0,12,12,12,10,10
+Fire & Emergency Services,Mechanic,0,0,0,0,0,1,1
+Fire & Emergency Services,Office Specialist II,2,2,2,2,2,2,2
+Fire & Emergency Services,Office Specialist III,1,1,2,2,2,2,2
+Fire & Emergency Services,Paramedic,0,0,18,18,18,31,31
+Fire & Emergency Services,Paramedic Supervisor I,6,6,7,7,7,7,7
+Fire & Emergency Services,Principal Program Manager,0,0,0,1,1,1,1
+Fire & Emergency Services,Program Manager II,0,0,0,1,1,1,1
+Fire & Emergency Services,Program Manager II****,0,0,0,0,0,1,1
+"Health, Housing & Community Services",Accounting Office Specialist III,3,3,3,3,3,3,3
+"Health, Housing & Community Services",Accounting Office Specialist Supervisor,0,1,1,1,1,1,1
+"Health, Housing & Community Services",Accounting Technician,1,1,1,1,1,1,1
+"Health, Housing & Community Services",Administrative & Fiscal Services Manager,1,1,1,1,1,1,1
+"Health, Housing & Community Services",Administrative Assistant,1,0,0,0,0,0,0
+"Health, Housing & Community Services",Administrative Secretary,1,1,1,1,1,1,1
+"Health, Housing & Community Services",Assistant Manager of Mental Health,1,1,1,1,1,1,1
+"Health, Housing & Community Services",Assistant Management Analyst,6,6,5,5,5,10,10
+"Health, Housing & Community Services",Assistant Mental Health Clinician,3,3,2,1,1,1,1
+"Health, Housing & Community Services",Associate Management Analyst,5,5,7,9,9,9,9
+"Health, Housing & Community Services",Associate Planner,1,1,1,0,0,0,0
+"Health, Housing & Community Services",Behavioral Health Clinician I,5,6,8,8,8,8,8
+"Health, Housing & Community Services",Behavioral Health Clinician II,25.5,24.5,26,25,25,27,27
+"Health, Housing & Community Services",Building Inspector I (Cert),1,1,1,1,1,1,1
+"Health, Housing & Community Services",Community Development Project Coordinator,6,6,6,8,8,8,8
+"Health, Housing & Community Services",Community Development Project Coordinator,0,0,1,1,1,1,1
+"Health, Housing & Community Services",Community Health Worker,1,1,1,1,1,1,1
+"Health, Housing & Community Services",Community Health Worker Specialist,10,10,9,9,9,9,9
+"Health, Housing & Community Services",Community Service Specialist I,6.5,4.5,3,2,2,2,3
+"Health, Housing & Community Services",Community Services Specialist II,8,8,11,13,13,13,13
+"Health, Housing & Community Services",Community Services Specialist II,0,0,1,1,1,1,1
+"Health, Housing & Community Services",Community Services Specialist III,4,6,5,8,8,9,9
+"Health, Housing & Community Services","Deputy Director of Health, Housing & Community Services",1,1,1,1,1,1,1
+"Health, Housing & Community Services","Director of Health, Housing & Community Services",1,1,1,1,1,1,1
+"Health, Housing & Community Services",Employment Program Administrator,1,0,0,0,0,0,0
+"Health, Housing & Community Services",Environmental Health Supervisor,1,1,1,1,1,1,1
+"Health, Housing & Community Services",Epidemiologist,1,3,3,2,2,2,2
+"Health, Housing & Community Services",Health Educator,0,0,0,0,0,2,2
+"Health, Housing & Community Services",Health Nutrition Program Coordinator,1,1,2,2,2,1,1
+"Health, Housing & Community Services",Health Officer (Certified),1,1,1,1,1,1,1
+"Health, Housing & Community Services",Health Services Program Specialist,8,8,9,9,9,6,6
+"Health, Housing & Community Services",Health Services Supervisor,2,1,1,1,1,1,1
+"Health, Housing & Community Services",Homeless Services Coordinator,1,1,0,0,0,0,0
+"Health, Housing & Community Services",Manager of Aging Services,1,1,1,1,1,1,1
+"Health, Housing & Community Services",Manager of Environmental Health,1,1,1,1,1,1,1
+"Health, Housing & Community Services",Manager of Housing and Community Services,1,1,1,1,1,0,0
+"Health, Housing & Community Services",Manager of Mental Health Services,1,1,1,1,1,1,1
+"Health, Housing & Community Services",Manager of Public Health Services,1,1,1,1,1,1,1
+"Health, Housing & Community Services","Manager, Family Health & Nursing Services",0,0,0,0,0,0,0
+"Health, Housing & Community Services",Mealsite Coordinator,1,1,1,1,1,1,1
+"Health, Housing & Community Services",Mental Health Clinical Supervisor,7,8,8.4,9,9,9,9
+"Health, Housing & Community Services",Mental Health Nurse,4.5,5.2,3.5,5.5,5.5,5.5,5.5
+"Health, Housing & Community Services",Mental Health Program Supervisor,4,4,4,4,4,6,6
+"Health, Housing & Community Services",Mid-Level Practitioner,1.1,1.1,0.6,0.6,0.6,0.6,0.6
+"Health, Housing & Community Services",Mini Bus Driver,2,2,2,2,2,2,2
+"Health, Housing & Community Services",Nutritionist,0.5,0.5,1.5,1.5,1.5,1.5,1.5
+"Health, Housing & Community Services",Office Specialist II,19,18,18,17,17,17,17
+"Health, Housing & Community Services",Office Specialist III,4,4,4,4,4,4,4
+"Health, Housing & Community Services",Office Specialist Supervisor,1,1,1,1,1,1,1
+"Health, Housing & Community Services",PPHP Deputy Health Officer,0,0,1,1,1,0,0
+"Health, Housing & Community Services",Principal Program Manager,0,0,0,0,0,1,1
+"Health, Housing & Community Services",Program Manager II,0,0,0,1,1,2,3
+"Health, Housing & Community Services",Psychiatrist,2,2.75,1.75,1.75,1.75,1.75,1.75
+"Health, Housing & Community Services",Public Health Nurse,8.75,9,7,7,7,7,7
+"Health, Housing & Community Services",Registered Environmental Health Specialist,6,6,6,6,6,6,6
+"Health, Housing & Community Services",Registered Nurse,2,2,1.8,1.8,1.8,1.8,1.8
+"Health, Housing & Community Services",Senior Behavioral Health Clinician,4,4,4,4,4,4,4
+"Health, Housing & Community Services",Senior Citizen Center Director,2,2,2,2,2,2,2
+"Health, Housing & Community Services",Senior Community Development Project Coordinator,1,1,2,3,3,4,4
+"Health, Housing & Community Services",Senior Community Health Specialist,4,4,4,4,4,4,4
+"Health, Housing & Community Services",Senior Environmental Health Specialist,2,2,2,2,2,2,2
+"Health, Housing & Community Services",Senior Health Management Analyst,1,1,0,0,0,1,1
+"Health, Housing & Community Services",Senior Health Services Program Specialist,4.8,4.8,5.8,5,5,5,5
+"Health, Housing & Community Services",Senior Management Analyst,2,3,4,6,6,6,6
+"Health, Housing & Community Services",Senior Nutrition Program Supervisor,0,0,0,0.8,0.8,0.8,0.8
+"Health, Housing & Community Services",Senior Service Assistant,4.75,4.75,4.75,5.25,5.25,5.25,5.25
+"Health, Housing & Community Services",Social Services Specialist,11,11,10,13,13,13,13
+"Health, Housing & Community Services",Supervising Mental Health Nurse,0,0,1,1,1,1,1
+"Health, Housing & Community Services",Supervising Psychiatrist,1,1,1,1,1,1,1
+"Health, Housing & Community Services",Supervising Public Health Nurse,2,2,2,2,2,2,2
+"Health, Housing & Community Services",Transportation Services Coordinator,0.5,1,1,1,1,1,1
+"Health, Housing & Community Services",Vector Control Technician,1,1,1,1,1,1,1
+Human Resources,Assistant Management Analyst,1,1,1,1,1,1,1
+Human Resources,Assistant Human Resources Analyst,1,1,1,2,2,1,1
+Human Resources,Associate Human Resources Analyst,4,4,4,6,6,5,5
+Human Resources,Director of Human Resources,1,1,1,1,1,1,1
+Human Resources,Equal Employment Opportunity & Diversity Officer,1,1,1,1,1,1,1
+Human Resources,Employee Relations Manager,1,1,1,1,1,1,1
+Human Resources,Human Resources Manager,1,1,1,1,1,1,1
+Human Resources,Human Resources Technician,4,4,4,5,5,5,5
+Human Resources,Information Systems Support Technician,1,1,1,1,1,1,1
+Human Resources,Occupational Health & Safety Officer,1,1,1,1,1,1,1
+Human Resources,Occupational Health & Safety Specialist,1,1,1,1,1,1,1
+Human Resources,Office Specialist II,2,2,2,2,2,2,2
+Human Resources,Senior Human Resources Analyst,2,2,2,2,2,4,4
+Human Resources,Training Officer,1,1,1,1,1,1,1
+Information Technology,Administrative Assistant,1,1,1,1,1,1,1
+Information Technology,Assistant Management Analyst,0,0,1,1,1,1,1
+Information Technology,Applications Programmer/ Analyst I,0,1,2,2,2,2,2
+Information Technology,Applications Programmer/ Analyst II,14,14,14,14,14,14,14
+Information Technology,Customer Service Specialist III,9,9,10,10,10,10,10
+Information Technology,Customer Service Manager,1,1,1,1,1,1,1
+Information Technology,Customer Service Supervisor,1,1,1,1,1,1,1
+Information Technology,Database Administrator,1,1,1,1,1,1,1
+Information Technology,Director of Information Technology,1,1,1,1,1,1,1
+Information Technology,Information Security Manager,1,1,1,1,1,1,1
+Information Technology,Information Systems Manager,1,1,1,1,1,1,1
+Information Technology,Information Systems Specialist,4,4,4,4,4,4,4
+Information Technology,Information Systems Support Technician,2,2,3,2,2,2,2
+Information Technology,Program Manager II,0,0,0,1,1,1,1
+Information Technology,Senior Information Systems Specialist,4,4,5,5,5,5,5
+Information Technology,Senior Management Analyst,1,1,1,1,1,1,1
+Information Technology,Senior Systems Analyst,5,5,5,4,4,4,4
+Berkeley Public Library,Accounting Office Specialist III,1,1,1,1,1,1,1
+Berkeley Public Library,Administrative & Fiscal Services Manager,1,1,1,1,1,1,1
+Berkeley Public Library,Administrative Secretary,1,1,1,1,1,1,1
+Berkeley Public Library,Assistant Human Resources Analyst,1,1,1,1,1,1,1
+Berkeley Public Library,Assistant Management Analyst,3,3,2,1,1,1,1
+Berkeley Public Library,Associate Human Resources Analyst,1,1,1,0,0,0,0
+Berkeley Public Library,Associate Management Analyst,0,1,1,2,2,2,2
+Berkeley Public Library,Building Maintenance Mechanic,2,2,2,2,2,2,2
+Berkeley Public Library,Circulation Services Manager,1,1,1,1,1,1,1
+Berkeley Public Library,Communication Specialist,0,0,0,0,0,1,1
+Berkeley Public Library,Deputy Director of Library Services,1,1,1,1,1,1,1
+Berkeley Public Library,Director of Library Services,1,1,1,1,1,1,1
+Berkeley Public Library,Information Systems Specialist,3,3,3,2,2,2,2
+Berkeley Public Library,Librarian I/II,21.3,22.3,22.8,25.8,25.8,26.5,26.5
+Berkeley Public Library,Library Aide,13,13.5,14,13,13,18.75,18.75
+Berkeley Public Library,Library Assistant,14.25,14.25,14.25,15.25,15.25,19.75,19.75
+Berkeley Public Library,Library Info Systems Administrator,1,1,1,1,1,1,1
+Berkeley Public Library,Library Literacy Program Coordinator,1,1,1,1,1,1,1
+Berkeley Public Library,Library Services Manager,2,2,2,2,2,2,2
+Berkeley Public Library,Library Specialist I,3,3,3,3,3,3,3
+Berkeley Public Library,Library Specialist II,13.55,13.8,13.8,13.55,13.55,15.05,15.05
+Berkeley Public Library,Mail Services Aide,2,2,2,2,2,2,2
+Berkeley Public Library,Program Manager II,0,0,0,1,1,1,1
+Berkeley Public Library,Senior Building Maintenance Supervisor,1,1,1,1,1,1,1
+Berkeley Public Library,Senior Human Resources Analyst,0,0,0,1,1,1,1
+Berkeley Public Library,Senior Information System Specialist,0,0,0,1,1,1,1
+Berkeley Public Library,Senior Librarian,3,3,3,3,3,3,3
+Berkeley Public Library,Social Services Specialist,0,1,1,1,1,1,1
+Berkeley Public Library,Supervising Librarian,8,8,8,8,8,9,9
+Berkeley Public Library,Supervising Library Assistant,9,9,9,9,9,9,9
+Berkeley Public Library,Tool Lending Specialist,3,3,3,3,3,3,3
+Mayor and Council,Assistant to Mayor,3,3,3,3,3,4,4
+Mayor and Council,Legislative Aides,12,12,16,16,16,19,19
+Police Accountability,Associate Management Analyst,0,0,2,2,2,3,3
+Police Accountability,Director of Police Accountability,0,1,1,1,1,1,1
+Police Accountability,Office Specialist III,0,1,1,1,1,0,0
+Police Accountability,Police Review Commission Officer,0,1,0,0,0,0,0
+Police Accountability,Police Accountability Investigator,0,1,1,2,2,2,2
+"Parks, Recreation & Waterfront",Accounting Office Specialist II,1,1,1,1,1,1,1
+"Parks, Recreation & Waterfront",Accounting Office Specialist III,2,2,2,2,2,2,2
+"Parks, Recreation & Waterfront",Accounting Office Specialist Supervisor,2,2,2,2,2,2,2
+"Parks, Recreation & Waterfront",Administrative Secretary,1,1,1,1,1,1,1
+"Parks, Recreation & Waterfront",Aquatics Coordinator,1,1,1,1,1,1,1
+"Parks, Recreation & Waterfront",Aquatics Facilities Supervisor,1,1,1,1,1,1,1
+"Parks, Recreation & Waterfront",Aquatics Specialist II,0.5,0.5,0,0,0,0,0
+"Parks, Recreation & Waterfront",Assistant Aquatics Coordinator,0,0,1,1,1,1,1
+"Parks, Recreation & Waterfront",Assistant Civil Engineer (Reg),1,2,2,2,2,2,2
+"Parks, Recreation & Waterfront",Assistant Management Analyst,2,2,2,2,2,2,2
+"Parks, Recreation & Waterfront",Assistant Recreation Coordinator,6,6,8,10,10,9,9
+"Parks, Recreation & Waterfront",Associate Civil Engineer,2,3,3,4,4,4,4
+"Parks, Recreation & Waterfront",Associate Management Analyst,1,1,1,1,1,1,1
+"Parks, Recreation & Waterfront",Building Maintenance Mechanic,9,9,9,9,9,9,9
+"Parks, Recreation & Waterfront",Building Maintenance Supervisor,1,1,1,1,1,1,1
+"Parks, Recreation & Waterfront",Camps Manager,1,2,2,2,2,2,2
+"Parks, Recreation & Waterfront",Capital Improvements Program Manager,1,1,1,0,0,0,0
+"Parks, Recreation & Waterfront",Deputy Director of Parks Recreation & Waterfront,1,1,1,1,1,1,1
+"Parks, Recreation & Waterfront",Director of Parks & Waterfront,1,1,1,1,1,1,1
+"Parks, Recreation & Waterfront",Forestry Climber,4,4,4,4,4,4,4
+"Parks, Recreation & Waterfront",Forestry Climber Supervisor,1,1,1,2,2,2,2
+"Parks, Recreation & Waterfront",Forestry Technician,1,1,1,1,1,1,1
+"Parks, Recreation & Waterfront",Landscape Equipment Operator,4,4,4,4,4,4,4
+"Parks, Recreation & Waterfront",Landscape Gardener,15,15,16,16,16,16,16
+"Parks, Recreation & Waterfront",Landscape Gardener Supervisor,5,5,5,5,5,5,5
+"Parks, Recreation & Waterfront",Marina Assistant,3,3,3,1,1,2,2
+"Parks, Recreation & Waterfront",Office Specialist II,2,2,4,1,1,1,1
+"Parks, Recreation & Waterfront",Office Specialist III,0,0,0,2,2,2,2
+"Parks, Recreation & Waterfront",Parks Superintendent,1,1,1,1,1,1,1
+"Parks, Recreation & Waterfront",Recreation & Youth Svcs Manager,1,1,1,1,1,1,1
+"Parks, Recreation & Waterfront",Recreation Activity Leader,5.75,5.75,3,2,2,2,2
+"Parks, Recreation & Waterfront",Recreation Coordinator,6,6,7,7,7,7,7
+"Parks, Recreation & Waterfront",Recreation Program Supervisor,3,3,3,4,4,4,4
+"Parks, Recreation & Waterfront",Rosarian,1,1,1,1,1,1,1
+"Parks, Recreation & Waterfront",Senior Building Maintenance Supervisor,1,1,1,1,1,1,1
+"Parks, Recreation & Waterfront",Senior Forestry Climber,3,3,3,3,3,3,3
+"Parks, Recreation & Waterfront",Senior Forestry Supervisor,1,1,1,1,1,1,1
+"Parks, Recreation & Waterfront",Senior Groundskeeper,1,1,1,1,1,1,1
+"Parks, Recreation & Waterfront",Senior Landscape Gardener,3,3,4,4,4,4,4
+"Parks, Recreation & Waterfront",Senior Landscape Gardener Supervisor,1,1,1,1,1,1,1
+"Parks, Recreation & Waterfront",Senior Management Analyst,2,2,2,2,2,2,2
+"Parks, Recreation & Waterfront",Sports Official,2,2,2,2,2,2,2
+"Parks, Recreation & Waterfront",Supervising Civil Engineer,1,1,2,2,2,2,2
+"Parks, Recreation & Waterfront",Waterfront Manager,1,1,1,1,1,1,1
+"Parks, Recreation & Waterfront",Waterfront Supervisor,1,1,1,1,1,1,1
+Planning & Development,Accounting Office Specialist II,1,1,3,2,2,2,2
+Planning & Development,Accounting Office Specialist III,3,3,3,3,3,3,3
+Planning & Development,Accounting Office Specialist Supervisor,0,0,1,1,1,1,1
+Planning & Development,Administrative & Fiscal Services Manager,1,1,1,1,1,1,1
+Planning & Development,Assistant Building & Safety Manager,1,1,1,1,1,1,1
+Planning & Development,Assistant Management Analyst,1,2,2,2,2,2,2
+Planning & Development,Assistant Inspector,0,0,0,1,1,1,1
+Planning & Development,Assistant Planner,6,6,7,7,7,7,7
+Planning & Development,Associate Management Analyst,3,3,3,3,3,3,3
+Planning & Development,Associate Planner,6,5,6,6,6,6,6
+Planning & Development,Associate Planner **,0,0,1,1,1,1,1
+Planning & Development,Building and Safety Manager,1,1,1,1,1,1,1
+Planning & Development,Building Inspector I (certified),2,4,2,2,2,2,2
+Planning & Development,Building Inspector II (certified),6,7,6,6,6,6,6
+Planning & Development,Building Plans Engineer,1,1,1,1,1,1,1
+Planning & Development,Building Plans Examiner,4,2,2.94,2.94,2.94,2.94,2.94
+Planning & Development,Community Services Specialist I,1.6,1.35,2,2,2,2,2
+Planning & Development,Community Services Specialist II,2.75,3.75,3.75,3.75,3.75,3.6,3.6
+Planning & Development,Community Services Specialist III,2.85,2.85,2.8,2.8,2.8,2.8,2.8
+Planning & Development,Deputy Director of Planning,0,0,1,1,1,1,1
+Planning & Development,Director of Planning,1,1,1,1,1,1,1
+Planning & Development,Energy Program Manager,1,1,1,0,0,0,0
+Planning & Development,Engineering Inspector,1,0,0,0,0,0,0
+Planning & Development,Hazardous Material Manager,1,1,1,1,1,1,1
+Planning & Development,Hazardous Material Specialist I,0,0,1,1,1,1,1
+Planning & Development,Hazardous Material Specialist II,4,4,3,3,3,3,3
+Planning & Development,Housing Inspector I (Certified),0,0,1,1,1,1,1
+Planning & Development,Housing Inspector II (Certified),5,6,2,2,2,2,2
+Planning & Development,Housing Inspector Supervisor,1,2,2,2,2,2,2
+Planning & Development,Land Use Planning Manager,1,1,1,1,1,1,1
+Planning & Development,Office Specialist II,7.5,7.5,7.75,7.75,7.75,7.75,7.75
+Planning & Development,Office Specialist III,2,3,3,3,3,3,3
+Planning & Development,Office Specialist Supervisor,1,1,1,1,1,1,1
+Planning & Development,Permit Center Coordinator,1,1,1,1,1,1,1
+Planning & Development,Permit Specialist,4,4,4,4,4,4,4
+Planning & Development,Planning Technician,2,4,3,3,3,3,3
+Planning & Development,Planning Technician **,0,0,1,1,1,1,1
+Planning & Development,Principal Planner,4,4,5,5,5,5,5
+Planning & Development,Program Manager II,0,0,0,1,1,1,1
+Planning & Development,Program Manager II***,0,0,0,1,1,1,1
+Planning & Development,Resilient Buildings Program Manager,1,0.88,0.8,0.8,0.8,0.8,0.8
+Planning & Development,Senior Building Inspector,2,2,2,2,2,3,3
+Planning & Development,Senior Building Plans Engineer,2,2,2,2,2,2,2
+Planning & Development,Senior Building Plans Examiner,2,2,2,2,2,2,2
+Planning & Development,Senior Housing Inspector,0,0,1,2,2,2,2
+Planning & Development,Senior Permit Specialist,2,2,2,2,2,2,2
+Planning & Development,Senior Planner,5,5,6,6,6,6,6
+Planning & Development,Supervising Building Inspector,1,1,1,1,1,1,1
+Police,Administrative & Fiscal Services Manager,1,1,1,1,1,1,1
+Police,Administrative Assistant,1,1,1,1,1,1,1
+Police,Assistant Management Analyst,2,2,4,4,4,4,4
+Police,Communications Manager,1,1,1,1,1,1,1
+Police,Community Service Officer,19,21,21,21,21,27,27
+Police,Community Service Officer **,0,0,6,6,6,0,0
+Police,Community Service Officer Supervisor,4,4,4,4,4,5,5
+Police,Community Service Officer Supervisor,0,0,1,1,1,0,0
+Police,Crime Analyst,1,1,3,3,3,2,2
+Police,Crime Scene Supervisor,1,1,1,1,1,1,1
+Police,Deputy Police Chief,0,0,0,0,0,1,1
+Police,Office Specialist II,5,5,5,5,5,5,5
+Police,Office Specialist III,6,6,6,6,6,6,6
+Police,Office Specialist Supervisor,1,1,1,1,1,1,1
+Police,Parking Enforcement Manager,1,1,1,1,1,1,1
+Police,Parking Enforcement Officer,21,21,22,22,22,22,22
+Police,Parking Enforcement Supervisor,2,2,2,2,2,2,2
+Police,Police Captain,4,4,4,4,4,3,3
+Police,Police Chief,1,1,1,1,1,1,1
+Police,Police Lieutenant,9,9,9,9,9,9,9
+Police,Police Officer,136,135,135,135,135,135,135
+Police,Police Sergeant,31,32,32,32,32,32,32
+Police,Principal Program Manager,0,0,0,0,0,1,1
+Police,Public Safety Dispatcher I & II,28,28,36,36,36,36,36
+Police,Supervising Public Safety Dispatcher,4,4,5,5,5,5,5
+Public Works,Accounting Office Specialist II,1,1,2,1,1,2,2
+Public Works,Accounting Office Specialist III,5,5,4,5,5,5,5
+Public Works,Accounting Office Specialist Supervisor,0,0,1,1,1,1,1
+Public Works,ADA Program Coordinator,0,0,0,0,0,1,1
+Public Works,Administrative Assistant,1,1,1,1,1,1,1
+Public Works,Administrative & Fiscal Services Manager,1,1,1,1,1,1,1
+Public Works,Administrative Secretary,2,2,2,2,2,2,2
+Public Works,Assistant Civil Engineer (Reg),5,5,5,5,5,5,5
+Public Works,Assistant Management Analyst,5,5,6,5,5,6,6
+Public Works,Assistant Planner,2,2,2,2,2,2,2
+Public Works,Assistant Public Works Engineer,2,2,2,2,2,2,2
+Public Works,Assistant Traffic Engineer,2,2,2,2,2,2,2
+Public Works,Associate Civil Engineer,10,10,9,9,9,10,10
+Public Works,Associate Management Analyst,4,4,5,5,5,5,5
+Public Works,Associate Planner,2,2,3,3,3,3,3
+Public Works,Associate Planner **,0,0,1,1,1,1,1
+Public Works,Associate Traffic Engineer,2,2,2,2,2,2,2
+Public Works,Building Maintenance Mechanic,5,5,5,5,5,5,5
+Public Works,Building Maintenance Mechanic Trainee,0,0,1,1,1,1,1
+Public Works,Building Maintenance Supervisor,1,1,1,0.94,0.94,0.94,0.94
+Public Works,Chief of Party,2,2,2,2,2,2,2
+Public Works,Communications Supervisor,0,0,0,0,0,1,1
+Public Works,Communications Technician,3,3,3,3,3,3,3
+Public Works,Community Development Project Coordinator,1,1,2,2,2,2,2
+Public Works,Community Services Specialist I,0,0,1,1,1,1,1
+Public Works,Concrete Finisher,3,3,3,3,3,3,3
+Public Works,Construction Equipment Operator,3,3,3,3,3,3,3
+Public Works,Container Maintenance Welder,2,2,2,2,2,2,2
+Public Works,Deputy Director of Public Works,1,1,1,1,1,1,1
+Public Works,Deputy Director of Public Works Reg,0,0,1,1,1,1,1
+Public Works,Director of Public Works,1,1,1,1,1,1,1
+Public Works,Disability Services Specialist,1,1,1,1,1,0,0
+Public Works,Drafting Aide,1,1,0,0,0,0,0
+Public Works,Drafting Technician,1,1,1,1,1,1,1
+Public Works,Electrical Parts Technician,1,1,0,1,1,1,1
+Public Works,Electrical Supervisor,0,0,0,0,0,1,1
+Public Works,Electrician,7,7,7,7,7,7,7
+Public Works,Engineering Inspector,8,9,9,9,9,9,9
+Public Works,Environmental Compliance Specialist,2,2,2,2,2,2,2
+Public Works,Equipment Superintendent,1,1,1,1,1,1,1
+Public Works,Facilities Maintenance Superintendent,1,1,1,1,1,1,1
+Public Works,Field Representative,3,3,7,6,6,6,6
+Public Works,Janitor,7,7,7,8,8,8,8
+Public Works,Janitor Supervisor,1,1,1,1,1,1,1
+Public Works,Junior Public Works Engineer,1,1,3,3,3,3,3
+Public Works,Laborer,21,21,20,20,20,20,20
+Public Works,Lead Communication Technician,1,1,1,1,1,1,1
+Public Works,Lead Electrician,3,3,3,3,3,3,3
+Public Works,Manager of Engineering,1,1,1,1,1,1,1
+Public Works,Mechanic,8,8,8,9,9,9,9
+Public Works,Mechanic Lead,1,1,1,1,1,1,1
+Public Works,Mechanic Supervisor,2,2,2,2,2,2,2
+Public Works,Mechanical Sweeper Operator,5,5,5,5,5,6,6
+Public Works,Occupational Health & Safety Officer,1,1,1,1,1,2,2
+Public Works,Office Specialist II,3,3,5,4,4,4,4
+Public Works,Office Specialist III,4,4,3,4,4,4,4
+Public Works,Parking Meter Maint & Collection Suprv,1,1,1,1,1,1,1
+Public Works,Parking Meter Maintenance Worker,6,6,6,6,6,6,6
+Public Works,Parking Meter Mechanic,5,5,5,4,4,4,4
+Public Works,Parking Services Manager,1,1,1,1,1,1,1
+Public Works,Principal Planner,1,1,1,1,1,1,1
+Public Works,Public Works Maintenance Superintendent,1,1,1,1,1,1,1
+Public Works,Public Works Operations Manager,2,2,2,2,2,2,2
+Public Works,Public Works Supervisor,6,5,6,7,7,7,7
+Public Works,Recycling Program Manager,1,1,1,1,1,1,1
+Public Works,Senior Building Inspector,1,2,3,1,1,0,0
+Public Works,Senior Building Maintenance Supervisor,1,1,0,0,0,0,0
+Public Works,Senior Drafting Technician,1,1,1,1,1,1,1
+Public Works,Senior Electrical Supervisor,1,1,1,1,1,0,0
+Public Works,Senior Engineering Inspector,1,0,0,1,1,1,1
+Public Works,Senior Equipment Supervisor,1,1,1,1,1,1,1
+Public Works,Senior Management Analyst,4,4,4,4,4,6,6
+Public Works,Senior Field Representative,0,0,0,1,1,1,1
+Public Works,Senior Planner,2,2,2,2,2,2,2
+Public Works,Senior Public Works Supervisor,2,3,3,3,3,3,3
+Public Works,Senior Solid Waste Supervisor,2,2,2,2,2,2,2
+Public Works,Service Technician,4,4,4,4,4,4,4
+Public Works,Sewer Maintenance Assistant Supervisor,7,7,7,7,7,7,7
+Public Works,Skilled Laborer,17,17,21,21,21,21,21
+Public Works,Solid Waste Loader Operator,2,2,2,2,2,2,2
+Public Works,Solid Waste Supervisor,4,4,4,4,4,5,5
+Public Works,Solid Waste Truck Driver,33,33,33,33,33,33,33
+Public Works,Solid Waste Worker,36,36,36,36,36,36,36
+Public Works,Solid Waste/Recycling Manager,1,1,1,1,1,1,1
+Public Works,Supervising Civil Engineer,4,4,4,5,5,5,5
+Public Works,Supervising Traffic Engineer,1,1,1,1,1,1,1
+Public Works,Survey Technician,1,1,1,1,1,1,1
+Public Works,Tractor Trailer Driver,7,7,7,7,7,7,7
+Public Works,Traffic Engineering Assistant,1,1,1,1,1,1,1
+Public Works,Traffic Maintenance Supervisor,1,1,1,1,1,1,1
+Public Works,Traffic Maintenance Worker I,3,3,4,4,4,4,4
+Public Works,Traffic Maintenance Worker II,2,2,2,2,2,2,2
+Public Works,Transportation Manager,1,1,0,1,1,1,1
+Public Works,Warehouse Operations Specialist,1,1,1,1,1,1,1
+Public Works,Weighmaster,4,4,4,4,4,4,4
+Public Works,Welder Mechanic,1,1,1,0,0,0,0
+Rent Stabilization Board,Accounting Office Specialist III,1,0,1,1,1,1,1
+Rent Stabilization Board,Administrative & Fiscal Services Manager,0,0,0,1,1,1,1
+Rent Stabilization Board,Assistant Management Analyst,0,0,0,0,0,1,1
+Rent Stabilization Board,Associate Management Analyst,1,1,1,1,1,1,1
+Rent Stabilization Board,Associate Planner,0,1,1,1,1,1,1
+Rent Stabilization Board,Community Services Specialist II,6,7,7,7,7,7,7
+Rent Stabilization Board,Community Services Specialist III,0.8,1.8,0.8,1,1,1,1
+Rent Stabilization Board,Deputy Director Rent Stabilization Program,1,1,0,0,0,0,0
+Rent Stabilization Board,General Counsel,0,1,1,1,1,1,1
+Rent Stabilization Board,Executive Director Rent Board,1,1,1,1,1,1,1
+Rent Stabilization Board,Legal Secretary,0.8,1,1,1,1,1,1
+Rent Stabilization Board,Office Specialist II,4,4,4,4,4,4,4
+Rent Stabilization Board,Office Specialist III,1,1,1,1,1,1,1
+Rent Stabilization Board,Senior Hearing Examiner,1,1,1,1,1,1,1
+Rent Stabilization Board,Senior Management Analyst,0.75,0.75,0.75,1,1,1,1
+Rent Stabilization Board,Senior Planner,1,1,1,1,1,1,1
+Rent Stabilization Board,Staff Attorney II,2,2,2,2,2,2,2
+Rent Stabilization Board,Staff Attorney III,1,0,0,0,0,0,0
